@@ -31975,6 +31975,49 @@
       "itemId": "ci_3sz76dda",
       "date": "2026-12-04",
       "done": true
+    },
+    {
+      "id": "op_dc46w44u",
+      "ts": 1796390594469,
+      "kind": "duration",
+      "exerciseId": "ex_xxhsayn8",
+      "sec": 207
+    },
+    {
+      "id": "op_kduzrzu0",
+      "ts": 1796390594472,
+      "kind": "rate",
+      "exerciseId": "ex_xxhsayn8",
+      "axis": "technique",
+      "date": "2026-12-04",
+      "level": "easy"
+    },
+    {
+      "id": "op_mbzgu0i0",
+      "ts": 1796390594474,
+      "kind": "rate",
+      "exerciseId": "ex_xxhsayn8",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-04",
+      "level": "easy"
+    },
+    {
+      "id": "op_h12k80rj",
+      "ts": 1796390594476,
+      "kind": "rate",
+      "exerciseId": "ex_xxhsayn8",
+      "axis": "strength",
+      "date": "2026-12-04",
+      "level": "easy"
+    },
+    {
+      "id": "op_higjeb1i",
+      "ts": 1796390594478,
+      "kind": "done",
+      "complexId": "cx_v2hmwlpg",
+      "itemId": "ci_khmtk6op",
+      "date": "2026-12-04",
+      "done": true
     }
   ]
 }
