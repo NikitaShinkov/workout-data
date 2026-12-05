@@ -18730,9 +18730,224 @@
       "includeWeekends": true
     },
     "cat_4f8fx3fe": {
-      "name": "Новая категория",
-      "exercises": [],
-      "complexes": [],
+      "name": "Колено",
+      "exercises": [
+        {
+          "id": "ex_vqkfthdy",
+          "name": "МФР",
+          "description": "Движения короткие. Делим бедро на три части и в каждой части делаем с разворотами ног: наружная ротация, ноги параллельны друг другу и внешняя ротация.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/f51e92188fc0f8ad.jpg",
+            "data/images/eb8dd844119f517a.jpg",
+            "data/images/ef6fe98d557ed105.jpg",
+            "data/images/e942767511b50bfa.jpg",
+            "data/images/aad9746d4d32a563.jpg"
+          ]
+        },
+        {
+          "id": "ex_zaf7i7j9",
+          "name": "МФР",
+          "description": "Нажимаем на ногу рукой и выпрямляем ногу",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/466823eb2c109eeb.jpg",
+            "data/images/6c288d233534c701.jpg"
+          ]
+        },
+        {
+          "id": "ex_g6btpt5f",
+          "name": "Разгибания ноги",
+          "description": "Немного подкручиваем таз вперёд. Протягиваем мышцу и не даём тазу прокручиваться назад. Стопу на себя",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/d9837f1229af5a8d.jpg",
+            "data/images/c1415d2050172c5d.jpg"
+          ]
+        },
+        {
+          "id": "ex_ugrs1rge",
+          "name": "Наклоны",
+          "description": "Держим поясницу",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/a27c4921b5e34ffb.jpg",
+            "data/images/c9436d83d3a4a8b6.jpg"
+          ]
+        },
+        {
+          "id": "ex_pdi408pr",
+          "name": "Разгибания",
+          "description": "Опускаемся в исходную позицию медленно",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/9fc949903b04e93e.jpg",
+            "data/images/5fb3370d5770f662.jpg",
+            "data/images/b7310b13df9474f8.jpg"
+          ]
+        },
+        {
+          "id": "ex_oihmf8ls",
+          "name": "Наклоны с отведением ноги",
+          "description": "Держим поясницу. Нога и спина в одной линии. Опорная нога прямая, колено выпрямлено",
+          "equipment": [
+            "chair"
+          ],
+          "images": [
+            "data/images/455a62b3a6ff9536.jpg",
+            "data/images/ee35f11e23680a89.jpg"
+          ]
+        },
+        {
+          "id": "ex_1irr9279",
+          "name": "МФР",
+          "description": "Эластичность мышц передней поверхности бедра.\nДвижения короткие. Делим бедро на три части и в каждой части делаем с разворотами ног: наружная ротация, ноги параллельны друг другу и внешняя ротация.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/f47b67a150486bae.jpg"
+          ]
+        },
+        {
+          "id": "ex_4miaz1zl",
+          "name": "МФР",
+          "description": "Эластичность мышц передней поверхности бедра.\nДвижения короткие. Делим бедро на три части и в каждой части делаем с разворотами ног: наружная ротация, ноги параллельны друг другу и внешняя ротация.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/d4c428b84f2a9ef5.jpg",
+            "data/images/3e643dbaf11b5e1b.jpg"
+          ]
+        },
+        {
+          "id": "ex_awqjtck3",
+          "name": "МФР",
+          "description": "",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/7aa069273510a6fa.jpg",
+            "data/images/6dc0cb7a33b39061.jpg"
+          ]
+        },
+        {
+          "id": "ex_avl2f0ii",
+          "name": "Сгибания",
+          "description": "Таз в нейтральном положении. Медленно",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/baf09ab2cb777a71.jpg",
+            "data/images/1fa39d6c0bcbc1dc.jpg"
+          ]
+        },
+        {
+          "id": "ex_lb4ltos3",
+          "name": "Сгибания",
+          "description": "Таз в нейтральном положении. Медленно",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/60bbe84690b25b61.jpg",
+            "data/images/b285e606a0450edc.jpg"
+          ]
+        },
+        {
+          "id": "ex_fic3w6z5",
+          "name": "Полуприсед",
+          "description": "Туловище отклонено назад, ягодицы расслаблены. Пятки можно отрывать.\nМедленно опускаемся вниз. Постепенно уходим в глубокую амплитуду",
+          "equipment": [
+            "chair"
+          ],
+          "images": [
+            "data/images/896d67aed2a358e6.jpg",
+            "data/images/41f9bdd24441f50e.jpg"
+          ]
+        }
+      ],
+      "complexes": [
+        {
+          "id": "cx_6rrza9pp",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_g3io7kzu",
+              "exerciseId": "ex_vqkfthdy"
+            },
+            {
+              "id": "ci_ysnq0uzu",
+              "exerciseId": "ex_zaf7i7j9"
+            },
+            {
+              "id": "ci_m6wzhz3t",
+              "exerciseId": "ex_g6btpt5f"
+            },
+            {
+              "id": "ci_qe2heof4",
+              "exerciseId": "ex_ugrs1rge"
+            },
+            {
+              "id": "ci_sns97qkh",
+              "exerciseId": "ex_pdi408pr"
+            },
+            {
+              "id": "ci_0runpphk",
+              "exerciseId": "ex_oihmf8ls"
+            }
+          ]
+        },
+        {
+          "id": "cx_1phb8v58",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_4widz9ch",
+              "exerciseId": "ex_1irr9279"
+            },
+            {
+              "id": "ci_ebixra0a",
+              "exerciseId": "ex_4miaz1zl"
+            },
+            {
+              "id": "ci_wd4enwnr",
+              "exerciseId": "ex_awqjtck3"
+            },
+            {
+              "id": "ci_0gowl6y7",
+              "exerciseId": "ex_avl2f0ii"
+            },
+            {
+              "id": "ci_hvrol70x",
+              "exerciseId": "ex_lb4ltos3"
+            },
+            {
+              "id": "ci_stmy4hgx",
+              "exerciseId": "ex_fic3w6z5"
+            }
+          ]
+        }
+      ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-09-03",
       "intervalDays": 1,
