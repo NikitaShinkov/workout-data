@@ -15545,7 +15545,7 @@
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-11-25",
       "intervalDays": 1,
-      "includeWeekends": false
+      "includeWeekends": true
     },
     "cat_k1r2jqn5": {
       "name": "Шея",
