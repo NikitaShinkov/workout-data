@@ -18884,6 +18884,487 @@
             "data/images/896d67aed2a358e6.jpg",
             "data/images/41f9bdd24441f50e.jpg"
           ]
+        },
+        {
+          "id": "ex_5xzlz3in",
+          "name": "МФР",
+          "description": "Эластичность мышц поверхности боковой фасции бедра. Движения короткие. Делим бедро на три части и в каждую часть прокатываем",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/f51f3c052db56216.jpg"
+          ]
+        },
+        {
+          "id": "ex_ni92dgp2",
+          "name": "МФР",
+          "description": "Эластичность мышц поверхности боковой фасции бедра. Движения короткие. Делим бедро на три части и в каждой части делаем скрутки вперёд назад",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/524710a100ad4766.jpg",
+            "data/images/dcd0141da704753d.jpg"
+          ]
+        },
+        {
+          "id": "ex_xqd61ju7",
+          "name": "МФР",
+          "description": "Эластичность мышц поверхности боковой фасции бедра. Движения короткие. Делим бедро на три части и в каждую часть прокатываем без весовой разгрузки",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/84adade168f637eb.jpg"
+          ]
+        },
+        {
+          "id": "ex_vt28vp46",
+          "name": "Увод таза",
+          "description": "Поясница ровная. Работа в ТБС",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/41864e4b69c0d63c.jpg",
+            "data/images/afab382eabab8b39.jpg"
+          ]
+        },
+        {
+          "id": "ex_vd2pkdei",
+          "name": "Шагания",
+          "description": "Поясница ровная. Работа в ТБС",
+          "equipment": [],
+          "images": [
+            "data/images/79fa6da5ba9f855e.jpg",
+            "data/images/9e831686ec2d08f1.jpg"
+          ]
+        },
+        {
+          "id": "ex_imkd5n85",
+          "name": "Приседания",
+          "description": "Колени внутрь не заваливаются",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/83080e209e57d27f.jpg",
+            "data/images/e45c6a07920f4b5f.jpg"
+          ]
+        },
+        {
+          "id": "ex_4g97s7u9",
+          "name": "Отведения",
+          "description": "Поясница стабильна",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/2b27d370007d51d1.jpg",
+            "data/images/ddc5c683bd258ddb.jpg"
+          ]
+        },
+        {
+          "id": "ex_aauxpnp3",
+          "name": "Шагания в приседе",
+          "description": "Вперёд, назад и в стороны по два шага",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/6be7a4fb42061fbb.jpg",
+            "data/images/62fa9575ca7a30ea.jpg"
+          ]
+        },
+        {
+          "id": "ex_q5sqng8e",
+          "name": "Ротация и присед",
+          "description": "Если тяжело, можно держаться за стул",
+          "equipment": [
+            "short_band",
+            "chair"
+          ],
+          "images": [
+            "data/images/aa3e77d943030428.jpg",
+            "data/images/21c9416a679dbd63.jpg"
+          ]
+        },
+        {
+          "id": "ex_m9exqklr",
+          "name": "Короткие выпады",
+          "description": "",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/2b27d370007d51d1.jpg",
+            "data/images/c81e0e01d2565b1b.jpg"
+          ]
+        },
+        {
+          "id": "ex_dxs8zynh",
+          "name": "Подъёмы",
+          "description": "Спина прижата к стене. Поочерёдно медленно поднимаем ноги",
+          "equipment": [],
+          "images": [
+            "data/images/19aff306bfafd02f.jpg",
+            "data/images/1fd61307762bdd24.jpg"
+          ]
+        },
+        {
+          "id": "ex_zx17z1hv",
+          "name": "Подъёмы",
+          "description": "Спина прижата к стене. Поочерёдно медленно поднимаем и выпрямляем ноги",
+          "equipment": [],
+          "images": [
+            "data/images/31b16a810788f514.jpg",
+            "data/images/f8164eab92c7ebd9.jpg"
+          ]
+        },
+        {
+          "id": "ex_8mbmbtja",
+          "name": "Опускания",
+          "description": "Медленно скатываемся. Встаём быстро и на двух ногах",
+          "equipment": [],
+          "images": [
+            "data/images/c0e53dd6b4636899.jpg",
+            "data/images/766a9db6f0baf62f.jpg"
+          ]
+        },
+        {
+          "id": "ex_bgvyb2he",
+          "name": "Опускания и подъём на одной ноге",
+          "description": "",
+          "equipment": [
+            "chair"
+          ],
+          "images": [
+            "data/images/7b3d1babd1ec8e0c.jpg",
+            "data/images/ad846d0a58d06fbe.jpg"
+          ]
+        },
+        {
+          "id": "ex_orhcbfef",
+          "name": "Опускания и подъём на одной ноге",
+          "description": "",
+          "equipment": [
+            "chair"
+          ],
+          "images": [
+            "data/images/59c342c9566802b1.jpg",
+            "data/images/faccea82930c7aae.jpg"
+          ]
+        },
+        {
+          "id": "ex_eth4wmfc",
+          "name": "Опускания и подъём на одной ноге",
+          "description": "",
+          "equipment": [],
+          "images": [
+            "data/images/b3df67e417458ea2.jpg",
+            "data/images/38fde666ada9d3e9.jpg"
+          ]
+        },
+        {
+          "id": "ex_af7azhtk",
+          "name": "Протягивание",
+          "description": "Нога прямая. Протягиваем мышцы задней поверхности бедра в разных плоскостях",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/10e3207b33eadb9c.jpg",
+            "data/images/da8d2c60e7ca0768.jpg",
+            "data/images/b7922450932a091d.jpg"
+          ]
+        },
+        {
+          "id": "ex_zaxsiha6",
+          "name": "Наклоны",
+          "description": "Удерживаем поясницу прямой",
+          "equipment": [],
+          "images": [
+            "data/images/d153d98c97ee3521.jpg",
+            "data/images/777dbf3dec47d513.jpg"
+          ]
+        },
+        {
+          "id": "ex_q0omfxn3",
+          "name": "Разгибания",
+          "description": "Удерживаем поясницу прямой. Меняем угол поворота бедра и пробуем растягивать в разных плоскостях",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/dc796fcf287c58a2.jpg",
+            "data/images/fab4340a33c67239.jpg"
+          ]
+        },
+        {
+          "id": "ex_wjxvg4ak",
+          "name": "Сгибания",
+          "description": "Удерживаем поясницу прямой. Меняем угол поворота бедра и пробуем растягивать в разных плоскостях",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/0c541e012a7fa461.jpg",
+            "data/images/624e94d4784f0921.jpg"
+          ]
+        },
+        {
+          "id": "ex_bo7d7zgu",
+          "name": "Разгибания",
+          "description": "Удерживаем поясницу прямой. Меняем угол поворота бедра и пробуем растягивать в разных плоскостях",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/95bdc7f17a44ac7d.jpg",
+            "data/images/8c997ec73d42f150.jpg"
+          ]
+        },
+        {
+          "id": "ex_0bqspmfv",
+          "name": "Шаг и поднятие ноги",
+          "description": "Тело и ноги не колеблются при движении, движения плавные",
+          "equipment": [],
+          "images": [
+            "data/images/a996e2e9b7d30595.jpg",
+            "data/images/b8aeea93b9bc0195.jpg",
+            "data/images/4d48bdfead0105d8.jpg"
+          ]
+        },
+        {
+          "id": "ex_kn4qjj0i",
+          "name": "Шаг и поднятие ноги",
+          "description": "Тело и ноги не колеблются при движении, движения плавные",
+          "equipment": [],
+          "images": [
+            "data/images/31f4d0e422fb9bb3.jpg",
+            "data/images/925b190c347d76ef.jpg",
+            "data/images/f9e2c86192534381.jpg"
+          ]
+        },
+        {
+          "id": "ex_m27mdukm",
+          "name": "Зашагивание и поднятие ноги",
+          "description": "Тело и ноги не колеблются при движении, движения плавные",
+          "equipment": [],
+          "images": [
+            "data/images/1d3cc983ca3170b5.jpg",
+            "data/images/ae8b0d84d2dca735.jpg"
+          ]
+        },
+        {
+          "id": "ex_6oa9il4k",
+          "name": "Полуприседы",
+          "description": "",
+          "equipment": [
+            "roller"
+          ],
+          "images": [
+            "data/images/ffe361a3649b70e8.jpg",
+            "data/images/486c06522a9afa3f.jpg"
+          ]
+        },
+        {
+          "id": "ex_r20gltea",
+          "name": "Наклоны",
+          "description": "",
+          "equipment": [],
+          "images": [
+            "data/images/c5b900b56094c05f.jpg",
+            "data/images/5ca88653ec7630bf.jpg"
+          ]
+        },
+        {
+          "id": "ex_6hnlgmhq",
+          "name": "Скручивания",
+          "description": "",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/9ac65daed47daf65.jpg",
+            "data/images/5800c19f198d0eb3.jpg"
+          ]
+        },
+        {
+          "id": "ex_fib1xou7",
+          "name": "Раскрытие",
+          "description": "В верхнем положении плечо не поднимается к уху",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/9b9fdd7b17de826c.jpg",
+            "data/images/e51305a8b65e2c4c.jpg"
+          ]
+        },
+        {
+          "id": "ex_61faam93",
+          "name": "Самолётик",
+          "description": "Колено стабильное, не болтается",
+          "equipment": [],
+          "images": [
+            "data/images/f5c8d9cdf008ba35.jpg",
+            "data/images/1fe33942103cc897.jpg"
+          ]
+        },
+        {
+          "id": "ex_vua3vzd7",
+          "name": "Прыжок вбок и наклон",
+          "description": "Колено стабильное, не болтается. Движение плавное. Прыжок в одну строну и наклон, потом прыжок в другую сторону и наклон",
+          "equipment": [],
+          "images": [
+            "data/images/b2707c7fb2ee857d.jpg",
+            "data/images/724c8742ae6001fc.jpg",
+            "data/images/f99964a65d4e139d.jpg",
+            "data/images/96c93f3c7b32e8cf.jpg"
+          ]
+        },
+        {
+          "id": "ex_naq8n39o",
+          "name": "Прыжок вбок",
+          "description": "Колено стабильное, не болтается. Движение плавное",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/4fb4178a1b47ac21.jpg",
+            "data/images/a4b3745410d73d02.jpg"
+          ]
+        },
+        {
+          "id": "ex_6czyfb6o",
+          "name": "Наклоны",
+          "description": "Голову не задираем назад",
+          "equipment": [],
+          "images": [
+            "data/images/3115f59468ed6d9e.jpg",
+            "data/images/c3da814741e9671a.jpg"
+          ]
+        },
+        {
+          "id": "ex_pkygwr51",
+          "name": "Наклоны",
+          "description": "Голову не задираем назад",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/fa2d9222eaee582e.jpg",
+            "data/images/709f09ab27ed650b.jpg"
+          ]
+        },
+        {
+          "id": "ex_2znbpvwl",
+          "name": "Подъёмы таза",
+          "description": "Стремимся пяткой к потолку. Спина прямая. Движение за счёт ягодиц",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/a65f4bb1955a8c4b.jpg",
+            "data/images/72bdcda4ea4c502f.jpg"
+          ]
+        },
+        {
+          "id": "ex_20gbne5h",
+          "name": "Сгибания",
+          "description": "",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/0cf8b1c5b76d8185.jpg",
+            "data/images/0b2ac712e4b9d2ca.jpg"
+          ]
+        },
+        {
+          "id": "ex_62fh72mn",
+          "name": "Прыжки",
+          "description": "Прыжок одной ногой и смена ног в воздех. Начинаем с угла в коленях 90 градусов. Затем можно увеличивать угол, выпрямляя ноги вперёд",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/0cc9f9f83d71a36b.jpg",
+            "data/images/fcfcba402b16efc5.jpg"
+          ]
+        },
+        {
+          "id": "ex_f2tnm4qo",
+          "name": "Наружная ротация",
+          "description": "",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/5db750db876b8544.jpg",
+            "data/images/8ea27f4c0dc1b933.jpg"
+          ]
+        },
+        {
+          "id": "ex_c16f5bsd",
+          "name": "Наружная ротация",
+          "description": "",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/85ed6bf2660c6fb5.jpg",
+            "data/images/a83bedcc03ba7cac.jpg"
+          ]
+        },
+        {
+          "id": "ex_ek4n374w",
+          "name": "Наружная ротация",
+          "description": "Поясница прямая",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/b3d28e6fe2ddff12.jpg",
+            "data/images/a7bbcb76d1e75d72.jpg"
+          ]
+        },
+        {
+          "id": "ex_ql9aqk8l",
+          "name": "Внутренняя ротация",
+          "description": "",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/5c1b1bbe616a093b.jpg",
+            "data/images/f162c0295fd01b28.jpg"
+          ]
+        },
+        {
+          "id": "ex_avyfut1o",
+          "name": "Внутренняя ротация с резинкой",
+          "description": "",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/4f8381e97ed79bce.jpg",
+            "data/images/79de614342e25fe7.jpg"
+          ]
         }
       ],
       "complexes": [
@@ -18944,6 +19425,218 @@
             {
               "id": "ci_stmy4hgx",
               "exerciseId": "ex_fic3w6z5"
+            }
+          ]
+        },
+        {
+          "id": "cx_2a9xcto8",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_8ae10h4p",
+              "exerciseId": "ex_5xzlz3in"
+            },
+            {
+              "id": "ci_odphen04",
+              "exerciseId": "ex_ni92dgp2"
+            },
+            {
+              "id": "ci_ycmvd5qv",
+              "exerciseId": "ex_xqd61ju7"
+            },
+            {
+              "id": "ci_84sch6z3",
+              "exerciseId": "ex_vt28vp46"
+            },
+            {
+              "id": "ci_5q37fzd5",
+              "exerciseId": "ex_vd2pkdei"
+            }
+          ]
+        },
+        {
+          "id": "cx_pmhvpg4e",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_i0kwy1d9",
+              "exerciseId": "ex_imkd5n85"
+            },
+            {
+              "id": "ci_50zhaikg",
+              "exerciseId": "ex_4g97s7u9"
+            },
+            {
+              "id": "ci_u808vtn6",
+              "exerciseId": "ex_aauxpnp3"
+            },
+            {
+              "id": "ci_bif40ba5",
+              "exerciseId": "ex_q5sqng8e"
+            },
+            {
+              "id": "ci_05vvbcv0",
+              "exerciseId": "ex_m9exqklr"
+            }
+          ]
+        },
+        {
+          "id": "cx_y4zf5mmc",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_0ls5wb6z",
+              "exerciseId": "ex_dxs8zynh"
+            },
+            {
+              "id": "ci_ox0gt1w4",
+              "exerciseId": "ex_zx17z1hv"
+            },
+            {
+              "id": "ci_yd4xwo7t",
+              "exerciseId": "ex_8mbmbtja"
+            },
+            {
+              "id": "ci_4765haim",
+              "exerciseId": "ex_bgvyb2he"
+            },
+            {
+              "id": "ci_5encd9g4",
+              "exerciseId": "ex_orhcbfef"
+            },
+            {
+              "id": "ci_ch8tm5nu",
+              "exerciseId": "ex_eth4wmfc"
+            }
+          ]
+        },
+        {
+          "id": "cx_gqw0a2j7",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_zpik9w56",
+              "exerciseId": "ex_af7azhtk"
+            },
+            {
+              "id": "ci_zjkghrzw",
+              "exerciseId": "ex_zaxsiha6"
+            },
+            {
+              "id": "ci_ap82a3bv",
+              "exerciseId": "ex_q0omfxn3"
+            },
+            {
+              "id": "ci_1l7ed0ej",
+              "exerciseId": "ex_wjxvg4ak"
+            },
+            {
+              "id": "ci_q298lxi8",
+              "exerciseId": "ex_bo7d7zgu"
+            }
+          ]
+        },
+        {
+          "id": "cx_dqd4dwfw",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_v2gxpzd2",
+              "exerciseId": "ex_0bqspmfv"
+            },
+            {
+              "id": "ci_llqbg92m",
+              "exerciseId": "ex_kn4qjj0i"
+            },
+            {
+              "id": "ci_3wtjr6di",
+              "exerciseId": "ex_m27mdukm"
+            },
+            {
+              "id": "ci_mzchavin",
+              "exerciseId": "ex_6oa9il4k"
+            },
+            {
+              "id": "ci_vwcf9rtg",
+              "exerciseId": "ex_r20gltea"
+            }
+          ]
+        },
+        {
+          "id": "cx_jplsdedw",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_acfovb00",
+              "exerciseId": "ex_6hnlgmhq"
+            },
+            {
+              "id": "ci_t7jybua5",
+              "exerciseId": "ex_fib1xou7"
+            },
+            {
+              "id": "ci_kf6sqlgz",
+              "exerciseId": "ex_61faam93"
+            },
+            {
+              "id": "ci_ud96vlq9",
+              "exerciseId": "ex_vua3vzd7"
+            },
+            {
+              "id": "ci_vy9r9xkp",
+              "exerciseId": "ex_naq8n39o"
+            }
+          ]
+        },
+        {
+          "id": "cx_gop107ip",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_gum4agqw",
+              "exerciseId": "ex_6czyfb6o"
+            },
+            {
+              "id": "ci_6bfw1msx",
+              "exerciseId": "ex_pkygwr51"
+            },
+            {
+              "id": "ci_yuvm8z8d",
+              "exerciseId": "ex_2znbpvwl"
+            },
+            {
+              "id": "ci_b8pxzpyc",
+              "exerciseId": "ex_20gbne5h"
+            },
+            {
+              "id": "ci_uwmtxpkk",
+              "exerciseId": "ex_62fh72mn"
+            }
+          ]
+        },
+        {
+          "id": "cx_dquqptjz",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_wvaeuwmg",
+              "exerciseId": "ex_f2tnm4qo"
+            },
+            {
+              "id": "ci_gjy3w3hx",
+              "exerciseId": "ex_c16f5bsd"
+            },
+            {
+              "id": "ci_t1yvhjwo",
+              "exerciseId": "ex_ek4n374w"
+            },
+            {
+              "id": "ci_ltbfrmbh",
+              "exerciseId": "ex_ql9aqk8l"
+            },
+            {
+              "id": "ci_1us3m29q",
+              "exerciseId": "ex_avyfut1o"
             }
           ]
         }
