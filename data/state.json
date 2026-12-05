@@ -13,7 +13,8 @@
     "cat_b5cg4a9o",
     "cat_k1r2jqn5",
     "cat_evjeknat",
-    "cat_rud8yq3p"
+    "cat_rud8yq3p",
+    "cat_4f8fx3fe"
   ],
   "categories": {
     "ankle": {
@@ -18727,6 +18728,15 @@
       "scheduleStartDate": "2026-12-05",
       "intervalDays": 1,
       "includeWeekends": true
+    },
+    "cat_4f8fx3fe": {
+      "name": "Новая категория",
+      "exercises": [],
+      "complexes": [],
+      "scheduleEnabled": true,
+      "scheduleStartDate": "2026-09-03",
+      "intervalDays": 1,
+      "includeWeekends": false
     }
   },
   "lastEquipment": [
