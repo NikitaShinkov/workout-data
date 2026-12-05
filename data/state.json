@@ -16089,7 +16089,7 @@
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-04",
       "intervalDays": 1,
-      "includeWeekends": false
+      "includeWeekends": true
     },
     "cat_evjeknat": {
       "name": "ТБС",
@@ -17472,13 +17472,1261 @@
       "includeWeekends": false
     },
     "cat_rud8yq3p": {
-      "name": "Новая категория",
-      "exercises": [],
-      "complexes": [],
+      "name": "Голеностоп",
+      "exercises": [
+        {
+          "id": "ex_sk29lric",
+          "name": "Сгибания",
+          "description": "Рукой давим в область таранной кости. Протягиваем колено вперёд, не отрывая при этом пятку. Меняем угол поворота: вперёд, внутрь, наружу",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/f6f1dbd69a611d87.jpg",
+            "data/images/531bdc3dbfde4616.jpg"
+          ]
+        },
+        {
+          "id": "ex_4lgaizw6",
+          "name": "Сгибания",
+          "description": "Нога от стены на пол стопы (12 см).  Меняем угол поворота: вперёд, внутрь, наружу.\nВсе своды стопы прямые в параллели, не заваливаются ни внутрь, ни наружу.",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/9f983ec001c3f75c.jpg",
+            "data/images/8719fe0ca30de49f.jpg",
+            "data/images/9f983ec001c3f75c.jpg",
+            "data/images/789a96c0a23b8379.jpg",
+            "data/images/9f983ec001c3f75c.jpg",
+            "data/images/d7d7830208265f76.jpg"
+          ]
+        },
+        {
+          "id": "ex_z8cxf9tf",
+          "name": "Сгибания",
+          "description": "Нога от стены на пол стопы (12 см).  Колено упирается в одну и ту же точку, но смещаем положение стопы: вперёд, внутрь, наружу.\nВсе своды стопы прямые в параллели, не заваливаются ни внутрь, ни наружу.",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/574fde96b2f71e7a.jpg",
+            "data/images/423d64322737b2dd.jpg",
+            "data/images/e08c9cfcfaeebfea.jpg"
+          ]
+        },
+        {
+          "id": "ex_a0iw61v0",
+          "name": "МФР икроножной мышцы",
+          "description": "Давим на ногу и параллельно тянем на себя стопу.  Меняем угол поворота стопы: вперёд, внутрь, наружу.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/3545fd5e244f3415.jpg",
+            "data/images/b990f497220c0dc7.jpg"
+          ]
+        },
+        {
+          "id": "ex_68fgaptw",
+          "name": "МФР малой и большой берцовой мышцы",
+          "description": "Давим на ногу",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/f44068d330b3a7ed.jpg",
+            "data/images/057c9f6ba2359ad5.jpg",
+            "data/images/93dc1dc06abc28e0.jpg",
+            "data/images/94014674505e8a3a.jpg"
+          ]
+        },
+        {
+          "id": "ex_iufcoiz4",
+          "name": "Сгибания",
+          "description": "Тянем стопу на себя. Бедро не включается.",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/02cf5e26bf34b4b6.jpg",
+            "data/images/d273f9dd295b1256.jpg"
+          ]
+        },
+        {
+          "id": "ex_k2o5i9ld",
+          "name": "Сгибания",
+          "description": "Сгибаем ногу в ТБС. Потом разгибаем стопу и медленно опускаем стопу.",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/4523e2e889b436e9.jpg",
+            "data/images/a4ff59dce01d3446.jpg",
+            "data/images/c00eea88c21de620.jpg",
+            "data/images/d3e3026ef5ffba53.jpg"
+          ]
+        },
+        {
+          "id": "ex_1jdk0rjk",
+          "name": "Разгибания",
+          "description": "Сгибаем ногу в ТБС. Статически удерживаем разгибатели голеностопа",
+          "equipment": [
+            "short_band",
+            "chair"
+          ],
+          "images": [
+            "data/images/ae61f2f7b749cc44.jpg",
+            "data/images/3f8c47ce1e61ca20.jpg"
+          ]
+        },
+        {
+          "id": "ex_8joemol4",
+          "name": "Сгибания",
+          "description": "Сгибаем ногу в ТБС. Таз не заваливается. Статически удерживаем разгибатели голеностопа. Поочерёдно меняем ноги",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/7ad936357fa320dc.jpg",
+            "data/images/441817df66021571.jpg"
+          ]
+        },
+        {
+          "id": "ex_tt1tln0t",
+          "name": "Сгибания и прыжки",
+          "description": "Сгибаем ногу в ТБС. Таз не заваливается. Статически удерживаем разгибатели голеностопа. Поочерёдно меняем ноги",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/bc4461cad44ae940.jpg",
+            "data/images/002e305975c77ca1.jpg"
+          ]
+        },
+        {
+          "id": "ex_fkdkupu8",
+          "name": "МФР",
+          "description": "Меняем три позиции — ближе к стопе, по середине, ближе к колену",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/74e2ae34f76a6457.jpg",
+            "data/images/2d713b7cf703c0d6.jpg"
+          ]
+        },
+        {
+          "id": "ex_75595nha",
+          "name": "МФР",
+          "description": "Давим на пяточную кость",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/476ee9badc28fa50.jpg",
+            "data/images/13d9d21990a2e00a.jpg"
+          ]
+        },
+        {
+          "id": "ex_nduwmoyv",
+          "name": "Разгибания",
+          "description": "Очень плавно динамически растягиваем",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/68f76a188a5a0a01.jpg",
+            "data/images/8c3d1bc235fb0d3b.jpg"
+          ]
+        },
+        {
+          "id": "ex_oivk3nh7",
+          "name": "Функциональный массаж",
+          "description": "Одной рукой зажимаем на голени место крепления передней большеберцовой мышцы.\nДругой рукой выполняем со стопой движение в противоположную сторону: сгибание и с внутренней ротацией — стопа вниз и наружу",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/6105fcd24d5e09a7.jpg",
+            "data/images/5a79387144dd46fe.jpg"
+          ]
+        },
+        {
+          "id": "ex_3idiljpo",
+          "name": "Функциональный массаж",
+          "description": "Одной рукой зажимаем на голени место крепления передней мышцы разгибателя стопы.\nДругой рукой выполняем со стопой движение в противоположную сторону: сгибание и с наружной ротацией — стопа вниз и внутрь",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/7007bc5c12bbc2c6.jpg",
+            "data/images/e8b7bc0197131dcb.jpg"
+          ]
+        },
+        {
+          "id": "ex_cnja6os4",
+          "name": "Разгибание и наружная ротация",
+          "description": "Передняя большеберцовая мышца",
+          "equipment": [
+            "short_band",
+            "chair"
+          ],
+          "images": [
+            "data/images/cda6f20a3f2be269.jpg",
+            "data/images/38d8bacdba4bf67d.jpg"
+          ]
+        },
+        {
+          "id": "ex_jtd47jrq",
+          "name": "Сгибание и наружная ротация",
+          "description": "Задняя большеберцовая мышца",
+          "equipment": [
+            "short_band",
+            "chair"
+          ],
+          "images": [
+            "data/images/627d3f2fb93693b5.jpg",
+            "data/images/f9989e539c6d7022.jpg"
+          ]
+        },
+        {
+          "id": "ex_8yzf0h55",
+          "name": "Наружная ротация",
+          "description": "Одна нога опорная, вторая расслаблена",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/cfb1949f760c0788.jpg",
+            "data/images/4ce2ba11b3adde7f.jpg"
+          ]
+        },
+        {
+          "id": "ex_uvsxvtt4",
+          "name": "Наружная ротация",
+          "description": "",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/097dc56fc77963f0.jpg",
+            "data/images/187290fa22e6d477.jpg"
+          ]
+        },
+        {
+          "id": "ex_67wrov5e",
+          "name": "Короткие шагания",
+          "description": "Колени не заваливаем. Шагаем вбок и вперёд, потом обратно назад и вбок",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/0e0291231e30f5a6.jpg",
+            "data/images/c130dbfe787cf5ef.jpg",
+            "data/images/026cfbf2723f43d6.jpg",
+            "data/images/eb645639fe2f3fa4.jpg",
+            "data/images/a599c295ea225c9b.jpg"
+          ]
+        },
+        {
+          "id": "ex_0hlmfnof",
+          "name": "Внутренняя ротация",
+          "description": "Движение за счёт голеностопа, а не за счёт колена и ТБС. Угол наклона небольшой",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/7aa8410891722eb2.jpg",
+            "data/images/3716fd73289fc583.jpg"
+          ]
+        },
+        {
+          "id": "ex_tks64cao",
+          "name": "Внутренняя ротация",
+          "description": "Лента лёгкая. Колено и ТБС стабильные",
+          "equipment": [
+            "short_band",
+            "chair"
+          ],
+          "images": [
+            "data/images/81161f8a8c280efb.jpg",
+            "data/images/4657d0bc542f1446.jpg"
+          ]
+        },
+        {
+          "id": "ex_u5l8al3u",
+          "name": "Внутренняя ротация",
+          "description": "",
+          "equipment": [
+            "short_band",
+            "chair"
+          ],
+          "images": [
+            "data/images/f4a5fc637597ce72.jpg",
+            "data/images/f3385ee091867c36.jpg"
+          ]
+        },
+        {
+          "id": "ex_z74vr3ge",
+          "name": "Внутренняя ротация",
+          "description": "Надавливаем и потом возвращаем ногу в исходное положение",
+          "equipment": [
+            "chair"
+          ],
+          "images": [
+            "data/images/edfd2c3de7ac4619.jpg",
+            "data/images/30241dc6e7ff3740.jpg"
+          ]
+        },
+        {
+          "id": "ex_eo29e4jy",
+          "name": "Внутренняя ротация",
+          "description": "Таз либо на полу, либо поднят, как в планке",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/933fb22f61ba09f4.jpg",
+            "data/images/f25c6f6103476c66.jpg"
+          ]
+        },
+        {
+          "id": "ex_so5h9dou",
+          "name": "Сгибания",
+          "description": "В начале стоим на носках на опоре. Затем одну ногу опускаем на пол. Потом опять поднимаемся на носки",
+          "equipment": [
+            "block"
+          ],
+          "images": [
+            "data/images/032913481491d26a.jpg",
+            "data/images/497f7372e0b16abe.jpg"
+          ]
+        },
+        {
+          "id": "ex_fyypfxre",
+          "name": "Сгибания со стадодинамикой",
+          "description": "Опускаемся вниз, в 4 положениях фиксируемся на 10 сек и немного подпружиниваем",
+          "equipment": [
+            "block"
+          ],
+          "images": [
+            "data/images/061a8344deff7148.jpg",
+            "data/images/166b7567a60bd21b.jpg",
+            "data/images/2b2cd3cd674a8e3c.jpg"
+          ]
+        },
+        {
+          "id": "ex_94gknfui",
+          "name": "Подъёмы со сгибаниями",
+          "description": "Сгибания сразу в голеностопах двух ног. В прогрессии делаем на одной ноге",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/9b21db77b8069250.jpg",
+            "data/images/ab66d025706e7ef0.jpg"
+          ]
+        },
+        {
+          "id": "ex_ftby2h0y",
+          "name": "Подъёмы со сгибаниями",
+          "description": "Резинка на задней ноге. Сгибания сразу в голеностопах двух ног",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/7332437738f28f32.jpg",
+            "data/images/d028df043ac7c579.jpg"
+          ]
+        },
+        {
+          "id": "ex_jeyusmds",
+          "name": "Подъёмы со сгибаниями",
+          "description": "Выталкиваемся импульсивно. Подъём стопы опорной ноги до большого пальца",
+          "equipment": [
+            "chair"
+          ],
+          "images": [
+            "data/images/b7539d8e89bf539f.jpg",
+            "data/images/4d90e3a306dcae8f.jpg"
+          ]
+        },
+        {
+          "id": "ex_cg59tz4q",
+          "name": "МФР",
+          "description": "Берём рукой большой палец. Выполняем сгибания пальца и уродим голеностопный сустав во внутреннюю ротацию",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/65cd104af57aac7f.jpg",
+            "data/images/a8b584c00c011630.jpg"
+          ]
+        },
+        {
+          "id": "ex_zjqb05ec",
+          "name": "Перенос тела из стороны в сторону",
+          "description": "Вставляем резинку между первым и вторым пальцем. Помимо переноса из стороны в сторону ещё можно повставать на носки",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/b5ad3616b19cfe2a.jpg",
+            "data/images/b0a1abb60fd915fd.jpg"
+          ]
+        },
+        {
+          "id": "ex_9n1jwxjy",
+          "name": "Сгибания большого пальца",
+          "description": "",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/9685616e241fda43.jpg",
+            "data/images/31aa571b900ee57b.jpg"
+          ]
+        },
+        {
+          "id": "ex_r2y6x5ir",
+          "name": "Сгибания большого пальца",
+          "description": "Движения по кругу, подгребающие под стопу",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/c61b9bcfad6250d8.jpg",
+            "data/images/80dcbc74f17c53d0.jpg"
+          ]
+        },
+        {
+          "id": "ex_89eyhp84",
+          "name": "Сгибания большого пальца",
+          "description": "Резинка обтянута за пяткой и за передними пальцами восьмёркой. Движения по кругу, подгребающие под стопу",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/151797dc263c8f9b.jpg",
+            "data/images/8728e5a91452a762.jpg"
+          ]
+        },
+        {
+          "id": "ex_5529ox9x",
+          "name": "Наружная ротация",
+          "description": "",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/6e99fcadc08d5b11.jpg",
+            "data/images/450a37a0fac0047a.jpg"
+          ]
+        },
+        {
+          "id": "ex_wawgnfud",
+          "name": "Внутренняя ротация",
+          "description": "",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/fad888d9a679b49e.jpg",
+            "data/images/013128cb3703305f.jpg"
+          ]
+        },
+        {
+          "id": "ex_hy48yy3f",
+          "name": "Сгибания",
+          "description": "Можно поворачивать стопу в наружную и внутреннюю ротацию",
+          "equipment": [
+            "mat",
+            "short_band"
+          ],
+          "images": [
+            "data/images/92784d5633501401.jpg",
+            "data/images/91722ae969365d0a.jpg"
+          ]
+        },
+        {
+          "id": "ex_j5h7s5ds",
+          "name": "Переходы",
+          "description": "Сначала ноги в стороны, потом обратно в центр. Можно использовать в качестве разминки",
+          "equipment": [],
+          "images": [
+            "data/images/c14140a6c4d6d48f.jpg",
+            "data/images/c516a7b787c2b9e2.jpg",
+            "data/images/9c5f8216b2dc7ed4.jpg",
+            "data/images/15edaa6f15112ec7.jpg"
+          ]
+        },
+        {
+          "id": "ex_bzgr2fdf",
+          "name": "Перекаты",
+          "description": "Сначала перекатываемся в одну сторону, потом в другую. Можно использовать в качестве разминки. Ротация за счёт ТБС, не подключаем спину.",
+          "equipment": [],
+          "images": [
+            "data/images/a0d64fb0e68d086b.jpg",
+            "data/images/a6df3d0dc614212b.jpg",
+            "data/images/e52f3dd46bc86c9e.jpg",
+            "data/images/5c2e005cb9676772.jpg",
+            "data/images/7d0ae766f16c5969.jpg"
+          ]
+        },
+        {
+          "id": "ex_pimjsfvg",
+          "name": "Выпады у стены",
+          "description": "Меняем углы постановки передней ноги: вбок наружу, вперед, вбок в сторону. И потом в обратную сторону. Таз ровный. Своды стопы прижаты плотно к полу.",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/7091f99271fee529.jpg",
+            "data/images/242d3aa640766909.jpg",
+            "data/images/07e032f2f75ee682.jpg",
+            "data/images/68e23b89f3c83d98.jpg",
+            "data/images/336ae413d0fce44f.jpg",
+            "data/images/07cbdebaa80dc8ab.jpg"
+          ]
+        },
+        {
+          "id": "ex_5gmox0cp",
+          "name": "Выпады у стены",
+          "description": "Стопы на одной линии, пятки не отрываются",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/3f9115826db46457.jpg",
+            "data/images/fb6a3b932d6c21f8.jpg"
+          ]
+        },
+        {
+          "id": "ex_dpbzj2wl",
+          "name": "Выпады у стены",
+          "description": "Стопы на одной линии, пятки не отрываются. Задняя нога прямая",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/1af006396d9f8e08.jpg",
+            "data/images/2af9a654756665bd.jpg"
+          ]
+        },
+        {
+          "id": "ex_4lw8cunv",
+          "name": "Вращения",
+          "description": "Сначала по часовой, потом против часовой. Вес переносим на вращающуюся ногу. Своды стопы прижаты плотно к полу.",
+          "equipment": [],
+          "images": [
+            "data/images/f73b69b4a4fbc0aa.jpg",
+            "data/images/bf5d1813f15798db.jpg"
+          ]
+        },
+        {
+          "id": "ex_34j2vw4j",
+          "name": "Выпады",
+          "description": "Выводим ногу в четырёх направлениях: вперёд, вбок, назад, назад в другой вбок. Своды стопы прижаты плотно к полу.",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/0d28853ebfe43fbf.jpg",
+            "data/images/887f64d806fc7f9c.jpg",
+            "data/images/0d28853ebfe43fbf.jpg",
+            "data/images/29d62aa0f3e4a517.jpg",
+            "data/images/0d28853ebfe43fbf.jpg",
+            "data/images/e0503c295eef8504.jpg"
+          ]
+        },
+        {
+          "id": "ex_qr3s21yl",
+          "name": "Подъём веса",
+          "description": "Ноги согнуты в коленях. Поднимаем вес с отрывом пяток",
+          "equipment": [
+            "weight",
+            "chair"
+          ],
+          "images": [
+            "data/images/10f11795c459179f.jpg",
+            "data/images/fa4decde2f5147c0.jpg"
+          ]
+        },
+        {
+          "id": "ex_0ru9utcn",
+          "name": "Подъём веса одной ногой",
+          "description": "Нога согнута в колени. Поднимаем вес с отрывом пяток. Вторая нога висит в воздухе",
+          "equipment": [
+            "weight",
+            "chair"
+          ],
+          "images": [
+            "data/images/56630696ce5175f7.jpg",
+            "data/images/b0e4dfcf3a743edc.jpg"
+          ]
+        },
+        {
+          "id": "ex_rjkg65fl",
+          "name": "Подъёмы с опорой на стену",
+          "description": "Движение только в голеностопном суставе",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/29f7a315c32f6255.jpg",
+            "data/images/608ae13c2fd6d206.jpg",
+            "data/images/89ba55ba49196080.jpg",
+            "data/images/192cf6f6cf5862d4.jpg"
+          ]
+        },
+        {
+          "id": "ex_c61mfcdx",
+          "name": "Подъёмы с опорой на стену на одной ноге",
+          "description": "Движение только в голеностопном суставе",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/49490374de0187af.jpg",
+            "data/images/a1ba9e2658ac85fe.jpg",
+            "data/images/7d962d5636e646d7.jpg",
+            "data/images/95e2bf8b079bfdbd.jpg"
+          ]
+        },
+        {
+          "id": "ex_bamvg7ba",
+          "name": "Подъёмы",
+          "description": "Задняя нога прямая. Все тела перенесён вперёд.",
+          "equipment": [],
+          "images": [
+            "data/images/b52f1845ce720af1.jpg",
+            "data/images/b7ad2760290c9258.jpg"
+          ]
+        },
+        {
+          "id": "ex_ti6gvbr3",
+          "name": "Прокатывание мячом",
+          "description": "Прокатываем внутреннюю и внешнюю часть стопы",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/bdcddd1637dcb242.jpg",
+            "data/images/1d02d3829baae84b.jpg"
+          ]
+        },
+        {
+          "id": "ex_zvhihx61",
+          "name": "Выпады на подъёме",
+          "description": "Задняя нога прямая",
+          "equipment": [
+            "mat",
+            "block"
+          ],
+          "images": [
+            "data/images/ae4bd62c2934790a.jpg",
+            "data/images/1f95c28358758345.jpg"
+          ]
+        },
+        {
+          "id": "ex_y1u5m243",
+          "name": "Подошвенное сгибание",
+          "description": "",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/66204dc06fa16267.jpg",
+            "data/images/b06ab1e26d6f3ade.jpg"
+          ]
+        },
+        {
+          "id": "ex_agicb89c",
+          "name": "Подъём на роле",
+          "description": "Обхватываем рол сводом стопы",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/310eb7ebc8b87615.jpg",
+            "data/images/ba17cec8423ce042.jpg"
+          ]
+        },
+        {
+          "id": "ex_jwzl3jjw",
+          "name": "Удержание баланса и подъём ноги на роле",
+          "description": "Обхватываем рол сводом стопы. Сначала удерживаем баланс, потом попеременно поднимаем ноги. Начинать лучше у стены",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/793c6d6beec49dde.jpg",
+            "data/images/387dd934bf7bccad.jpg"
+          ]
+        },
+        {
+          "id": "ex_wmc0jb77",
+          "name": "Подъёмы на носках",
+          "description": "Удерживаем жёстко мяч между пяток",
+          "equipment": [],
+          "images": [
+            "data/images/8adc86de9367abee.jpg",
+            "data/images/2e7076796209972e.jpg"
+          ]
+        },
+        {
+          "id": "ex_itqlvxvv",
+          "name": "Подъёмы ног",
+          "description": "Встаём в позицию боковой планки. Опорная нога у стены на внешнем своде стопы. Удерживая это положение, поднимаем ногу. Удерживаем стабильность корпуса и голеностопа опорной ноги",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/f983e05fc09c8e5f.jpg",
+            "data/images/0c46052c2e79b168.jpg"
+          ]
+        },
+        {
+          "id": "ex_d9vs5rsq",
+          "name": "Подъёмы ног",
+          "description": "Встаём в позицию боковой планки. Опорная нога дальше от стены на внешнем своде стопы (также можно пробовать на внутреннем своде стопы). Удерживая это положение, поднимаем ногу. Удерживаем стабильность корпуса и голеностопа опорной ноги",
+          "equipment": [
+            "wall"
+          ],
+          "images": [
+            "data/images/5dd6150b1d6b2c27.jpg",
+            "data/images/3eefe70e205cd726.jpg"
+          ]
+        },
+        {
+          "id": "ex_sf70v1ej",
+          "name": "Подъёмы ног с резинкой",
+          "description": "Удерживаем нейтраль. Поочерёдно поднимаем ноги",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/bf1b89465f6c7565.jpg",
+            "data/images/0454e4cbb229430c.jpg"
+          ]
+        },
+        {
+          "id": "ex_klcrd5fd",
+          "name": "Удержание баланса с перемещением груза",
+          "description": "Удерживаем нейтраль",
+          "equipment": [
+            "weight"
+          ],
+          "images": [
+            "data/images/0e0660586222b90b.jpg",
+            "data/images/ce1302d486fb05ed.jpg",
+            "data/images/e4ca7c466d39cfd1.jpg"
+          ]
+        },
+        {
+          "id": "ex_w34doi8p",
+          "name": "Сенсомоторный контроль",
+          "description": "Руки выпрямлены. Одна нога поднята. Крутим головой медленно влево вправо, удерживая равновесие",
+          "equipment": [],
+          "images": [
+            "data/images/9a6709190c4b53b2.jpg",
+            "data/images/1e929d26cedc1c94.jpg"
+          ]
+        },
+        {
+          "id": "ex_mfqy9xgl",
+          "name": "Удержание баланса с перемещением груза",
+          "description": "Вращаем груз вокруг таза, удерживая равновесие. Смотрим вперед",
+          "equipment": [
+            "weight"
+          ],
+          "images": [
+            "data/images/214b1c44222aabfe.jpg",
+            "data/images/25bd16cd8126d098.jpg",
+            "data/images/88a9820c77e49326.jpg",
+            "data/images/abfb6a77c20864de.jpg"
+          ]
+        },
+        {
+          "id": "ex_dbgdof7t",
+          "name": "Сенсомоторный контроль с грузом",
+          "description": "Одна нога поднята, со стороны поднятой ноги берём в руку груз. Вторая рука выпрямлена. Крутим головой медленно влево вправо, удерживая равновесие",
+          "equipment": [
+            "weight"
+          ],
+          "images": [
+            "data/images/2b1d473e7d1d05db.jpg",
+            "data/images/d8ecec9c7c4c6c50.jpg"
+          ]
+        },
+        {
+          "id": "ex_bw4iy6m6",
+          "name": "Сенсомоторный контроль с грузом",
+          "description": "Закрываем глаза. Руки выпрямлены. Одна нога поднята. Крутим головой медленно по часовой и против часовой стрелки, удерживая равновесие",
+          "equipment": [],
+          "images": [
+            "data/images/10878656291d92c0.jpg",
+            "data/images/79d95608b94b122b.jpg"
+          ]
+        },
+        {
+          "id": "ex_7up5vhi2",
+          "name": "Сенсомоторный контроль с грузом",
+          "description": "Груз берём в руку со стороны опорной ноги. Закрываем глаза. Вторая рука выпрямлена. Одна нога поднята. Крутим головой медленно влево вправо, удерживая равновесие",
+          "equipment": [
+            "weight"
+          ],
+          "images": [
+            "data/images/81adeba86d6d4aa1.jpg",
+            "data/images/f40133fb3d84b97b.jpg"
+          ]
+        },
+        {
+          "id": "ex_jid4p4c7",
+          "name": "Прыжки. Двигательный контроль",
+          "description": "Делаем звёздочку из лент. Приземляемся чётко на ленту",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/5cf4ec0f05444d2d.jpg",
+            "data/images/6af00dbe141b37fa.jpg"
+          ]
+        },
+        {
+          "id": "ex_y7xwyjfz",
+          "name": "Приземления",
+          "description": "Резкий выброс вверх. Очень плавное приземление",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/5eb6d44773d37744.jpg",
+            "data/images/edf15c0f01ee6afb.jpg"
+          ]
+        },
+        {
+          "id": "ex_kyuxrlsd",
+          "name": "Прыжки. Двигательный контроль",
+          "description": "Раскидываем резинки произвольным образом. Приземляемся чётко на ленту",
+          "equipment": [
+            "short_band"
+          ],
+          "images": [
+            "data/images/8b2011e0f69735e1.jpg",
+            "data/images/e77296cba66a0aec.jpg"
+          ]
+        },
+        {
+          "id": "ex_j9zmiw5b",
+          "name": "Прыжки. Двигательный контроль",
+          "description": "Второй человек толкает в бок, надо приземляться безопасно",
+          "equipment": [],
+          "images": [
+            "data/images/563b5c8de0355304.jpg",
+            "data/images/a22a94cd428d9531.jpg"
+          ]
+        },
+        {
+          "id": "ex_7se1mrwx",
+          "name": "Спрыгиваем с опоры",
+          "description": "Спрыгиваем вниз, после приземления сразу отпрыгиваем вбок.",
+          "equipment": [
+            "block"
+          ],
+          "images": [
+            "data/images/7647f5c9be7cd8c8.jpg",
+            "data/images/a9422c019f267c9e.jpg",
+            "data/images/716fbafac8e9e95e.jpg",
+            "data/images/a3274fdf4b207551.jpg"
+          ]
+        }
+      ],
+      "complexes": [
+        {
+          "id": "cx_fku69fe9",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_pd32xcjj",
+              "exerciseId": "ex_sk29lric"
+            },
+            {
+              "id": "ci_g9cui9gv",
+              "exerciseId": "ex_4lgaizw6"
+            },
+            {
+              "id": "ci_5e14syas",
+              "exerciseId": "ex_z8cxf9tf"
+            },
+            {
+              "id": "ci_ry9c8dp6",
+              "exerciseId": "ex_a0iw61v0"
+            },
+            {
+              "id": "ci_6gn6zdwi",
+              "exerciseId": "ex_68fgaptw"
+            }
+          ]
+        },
+        {
+          "id": "cx_3mq0565j",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_3uxs9qtw",
+              "exerciseId": "ex_iufcoiz4"
+            },
+            {
+              "id": "ci_xizm8y3t",
+              "exerciseId": "ex_k2o5i9ld"
+            },
+            {
+              "id": "ci_ef8jcoib",
+              "exerciseId": "ex_1jdk0rjk"
+            },
+            {
+              "id": "ci_hps3657k",
+              "exerciseId": "ex_8joemol4"
+            },
+            {
+              "id": "ci_4tjymxnq",
+              "exerciseId": "ex_tt1tln0t"
+            }
+          ]
+        },
+        {
+          "id": "cx_ts9ikehn",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_ggcfcqa3",
+              "exerciseId": "ex_fkdkupu8"
+            },
+            {
+              "id": "ci_7f46ru69",
+              "exerciseId": "ex_75595nha"
+            },
+            {
+              "id": "ci_iqg0eo29",
+              "exerciseId": "ex_nduwmoyv"
+            },
+            {
+              "id": "ci_wnaas7lt",
+              "exerciseId": "ex_oivk3nh7"
+            },
+            {
+              "id": "ci_e5h9bs99",
+              "exerciseId": "ex_3idiljpo"
+            }
+          ]
+        },
+        {
+          "id": "cx_nlroypwq",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_ijfrfahm",
+              "exerciseId": "ex_cnja6os4"
+            },
+            {
+              "id": "ci_vh8kxzt8",
+              "exerciseId": "ex_jtd47jrq"
+            },
+            {
+              "id": "ci_l45ys7bw",
+              "exerciseId": "ex_8yzf0h55"
+            },
+            {
+              "id": "ci_dw6ebsxw",
+              "exerciseId": "ex_uvsxvtt4"
+            },
+            {
+              "id": "ci_sqxrm8k6",
+              "exerciseId": "ex_67wrov5e"
+            }
+          ]
+        },
+        {
+          "id": "cx_pq7cndwf",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_dkjfjsza",
+              "exerciseId": "ex_0hlmfnof"
+            },
+            {
+              "id": "ci_4rtwhu21",
+              "exerciseId": "ex_tks64cao"
+            },
+            {
+              "id": "ci_3bgd9bws",
+              "exerciseId": "ex_u5l8al3u"
+            },
+            {
+              "id": "ci_mzzg8087",
+              "exerciseId": "ex_z74vr3ge"
+            },
+            {
+              "id": "ci_wl9byt6e",
+              "exerciseId": "ex_eo29e4jy"
+            }
+          ]
+        },
+        {
+          "id": "cx_rnsadf8d",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_jbv7dtvj",
+              "exerciseId": "ex_so5h9dou"
+            },
+            {
+              "id": "ci_pf5e32mk",
+              "exerciseId": "ex_fyypfxre"
+            },
+            {
+              "id": "ci_ntblg0ng",
+              "exerciseId": "ex_94gknfui"
+            },
+            {
+              "id": "ci_el9kt9u3",
+              "exerciseId": "ex_ftby2h0y"
+            },
+            {
+              "id": "ci_pvf4rkjl",
+              "exerciseId": "ex_jeyusmds"
+            }
+          ]
+        },
+        {
+          "id": "cx_ne8aivop",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_dv40dkvk",
+              "exerciseId": "ex_cg59tz4q"
+            },
+            {
+              "id": "ci_4zhyxr7x",
+              "exerciseId": "ex_zjqb05ec"
+            },
+            {
+              "id": "ci_v7y1av3z",
+              "exerciseId": "ex_9n1jwxjy"
+            },
+            {
+              "id": "ci_ws21p7xp",
+              "exerciseId": "ex_r2y6x5ir"
+            },
+            {
+              "id": "ci_c2tubsno",
+              "exerciseId": "ex_89eyhp84"
+            }
+          ]
+        },
+        {
+          "id": "cx_v5wvihil",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_k4re1of0",
+              "exerciseId": "ex_5529ox9x"
+            },
+            {
+              "id": "ci_ltwvwcbb",
+              "exerciseId": "ex_wawgnfud"
+            },
+            {
+              "id": "ci_d0p5wnjh",
+              "exerciseId": "ex_hy48yy3f"
+            },
+            {
+              "id": "ci_4idf82g3",
+              "exerciseId": "ex_j5h7s5ds"
+            },
+            {
+              "id": "ci_mp0hpvbd",
+              "exerciseId": "ex_bzgr2fdf"
+            }
+          ]
+        },
+        {
+          "id": "cx_5280mfqe",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_vt903mty",
+              "exerciseId": "ex_pimjsfvg"
+            },
+            {
+              "id": "ci_1r2a02qk",
+              "exerciseId": "ex_5gmox0cp"
+            },
+            {
+              "id": "ci_fywyjuto",
+              "exerciseId": "ex_dpbzj2wl"
+            },
+            {
+              "id": "ci_j0ntbsbj",
+              "exerciseId": "ex_4lw8cunv"
+            },
+            {
+              "id": "ci_8slx5qo8",
+              "exerciseId": "ex_34j2vw4j"
+            }
+          ]
+        },
+        {
+          "id": "cx_6d035yi5",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_xoccu2cg",
+              "exerciseId": "ex_qr3s21yl"
+            },
+            {
+              "id": "ci_hqzee1em",
+              "exerciseId": "ex_0ru9utcn"
+            },
+            {
+              "id": "ci_y74oujgt",
+              "exerciseId": "ex_rjkg65fl"
+            },
+            {
+              "id": "ci_82nvfv0w",
+              "exerciseId": "ex_c61mfcdx"
+            },
+            {
+              "id": "ci_qh2y3rf9",
+              "exerciseId": "ex_bamvg7ba"
+            }
+          ]
+        },
+        {
+          "id": "cx_pwtxdm5t",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_1r0y12oz",
+              "exerciseId": "ex_ti6gvbr3"
+            },
+            {
+              "id": "ci_fmfg4dd5",
+              "exerciseId": "ex_zvhihx61"
+            },
+            {
+              "id": "ci_cbts8ufg",
+              "exerciseId": "ex_y1u5m243"
+            },
+            {
+              "id": "ci_k26no23l",
+              "exerciseId": "ex_agicb89c"
+            },
+            {
+              "id": "ci_wu0xqg3f",
+              "exerciseId": "ex_jwzl3jjw"
+            }
+          ]
+        },
+        {
+          "id": "cx_4zpvpfeq",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_ss3dmu5h",
+              "exerciseId": "ex_wmc0jb77"
+            },
+            {
+              "id": "ci_zp2ckqky",
+              "exerciseId": "ex_itqlvxvv"
+            },
+            {
+              "id": "ci_23pymx6p",
+              "exerciseId": "ex_d9vs5rsq"
+            },
+            {
+              "id": "ci_hx02r4r6",
+              "exerciseId": "ex_sf70v1ej"
+            },
+            {
+              "id": "ci_96gefo0y",
+              "exerciseId": "ex_klcrd5fd"
+            }
+          ]
+        },
+        {
+          "id": "cx_52pgizsk",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_f7iw1g64",
+              "exerciseId": "ex_w34doi8p"
+            },
+            {
+              "id": "ci_ntpp1pvh",
+              "exerciseId": "ex_mfqy9xgl"
+            },
+            {
+              "id": "ci_fxukxqve",
+              "exerciseId": "ex_dbgdof7t"
+            },
+            {
+              "id": "ci_reyksu12",
+              "exerciseId": "ex_bw4iy6m6"
+            },
+            {
+              "id": "ci_us2eot71",
+              "exerciseId": "ex_7up5vhi2"
+            }
+          ]
+        },
+        {
+          "id": "cx_ey4qydx4",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_bx26eowu",
+              "exerciseId": "ex_jid4p4c7"
+            },
+            {
+              "id": "ci_k7cacfrc",
+              "exerciseId": "ex_y7xwyjfz"
+            },
+            {
+              "id": "ci_7af5lcpp",
+              "exerciseId": "ex_kyuxrlsd"
+            },
+            {
+              "id": "ci_8b3xrnib",
+              "exerciseId": "ex_j9zmiw5b"
+            },
+            {
+              "id": "ci_q6rjnuzi",
+              "exerciseId": "ex_7se1mrwx"
+            }
+          ]
+        }
+      ],
       "scheduleEnabled": true,
-      "scheduleStartDate": "2026-09-03",
+      "scheduleStartDate": "2026-12-05",
       "intervalDays": 1,
-      "includeWeekends": false
+      "includeWeekends": true
     }
   },
   "lastEquipment": [
