@@ -34950,6 +34950,92 @@
       "complexId": "cx_4hpuiq1p",
       "date": "2026-12-10",
       "done": true
+    },
+    {
+      "id": "op_vrfi7d6r",
+      "ts": 1796910859781,
+      "kind": "duration",
+      "exerciseId": "ex_so5h9dou",
+      "sec": 123
+    },
+    {
+      "id": "op_tse2k3u2",
+      "ts": 1796910859785,
+      "kind": "rate",
+      "exerciseId": "ex_so5h9dou",
+      "axis": "technique",
+      "date": "2026-12-10",
+      "level": "easy"
+    },
+    {
+      "id": "op_coqkeucs",
+      "ts": 1796910859788,
+      "kind": "rate",
+      "exerciseId": "ex_so5h9dou",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-10",
+      "level": "easy"
+    },
+    {
+      "id": "op_lhkeqvx6",
+      "ts": 1796910859791,
+      "kind": "rate",
+      "exerciseId": "ex_so5h9dou",
+      "axis": "strength",
+      "date": "2026-12-10",
+      "level": "easy"
+    },
+    {
+      "id": "op_ft56zfxa",
+      "ts": 1796910859792,
+      "kind": "done",
+      "complexId": "cx_rnsadf8d",
+      "itemId": "ci_jbv7dtvj",
+      "date": "2026-12-10",
+      "done": true
+    },
+    {
+      "id": "op_y70hv26c",
+      "ts": 1796910966129,
+      "kind": "duration",
+      "exerciseId": "ex_fyypfxre",
+      "sec": 106
+    },
+    {
+      "id": "op_9r37ctua",
+      "ts": 1796910966133,
+      "kind": "rate",
+      "exerciseId": "ex_fyypfxre",
+      "axis": "technique",
+      "date": "2026-12-10",
+      "level": "easy"
+    },
+    {
+      "id": "op_lahgxaxv",
+      "ts": 1796910966135,
+      "kind": "rate",
+      "exerciseId": "ex_fyypfxre",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-10",
+      "level": "easy"
+    },
+    {
+      "id": "op_ooery17w",
+      "ts": 1796910966137,
+      "kind": "rate",
+      "exerciseId": "ex_fyypfxre",
+      "axis": "strength",
+      "date": "2026-12-10",
+      "level": "easy"
+    },
+    {
+      "id": "op_myytyzqd",
+      "ts": 1796910966140,
+      "kind": "done",
+      "complexId": "cx_rnsadf8d",
+      "itemId": "ci_pf5e32mk",
+      "date": "2026-12-10",
+      "done": true
     }
   ]
 }
