@@ -17206,14 +17206,16 @@
         }
       ],
       "scheduleEnabled": true,
-      "scheduleStartDate": "2026-12-04",
+      "scheduleStartDate": "2026-12-14",
       "scheduleMode": "week",
       "weekDays": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6,
+        0
       ],
       "intervalDays": 1,
       "includeWeekends": true
