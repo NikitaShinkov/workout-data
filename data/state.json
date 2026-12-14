@@ -16044,7 +16044,8 @@
       "scheduleMode": "week",
       "weekDays": [
         2,
-        4
+        4,
+        6
       ],
       "intervalDays": 2,
       "includeWeekends": false
@@ -24922,7 +24923,8 @@
       "scheduleMode": "week",
       "weekDays": [
         2,
-        4
+        4,
+        6
       ],
       "intervalDays": 1,
       "includeWeekends": true
