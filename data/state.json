@@ -18588,14 +18588,12 @@
         }
       ],
       "scheduleEnabled": true,
-      "scheduleStartDate": "2026-12-05",
-      "scheduleMode": "interval",
+      "scheduleStartDate": "2026-12-14",
+      "scheduleMode": "week",
       "weekDays": [
-        1,
         2,
-        3,
         4,
-        5
+        6
       ],
       "intervalDays": 1,
       "includeWeekends": true
