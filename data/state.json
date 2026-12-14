@@ -16501,7 +16501,243 @@
       "name": "Шея",
       "exercises": [
         {
-          "id": "ex_cmqm12bk",
+          "id": "ex_m4aeec9l",
+          "name": "Скручивания и раскручивания",
+          "description": "Поясница не подключается к работе. Занимаем немного скрученное положение, чтобы выключить поясницу. В движении задействуется только верхняя часть позвоночника и грудного отдела. Постепенно увеличиваем амплитуду движения. Голова прямая, не запрокидывается назад",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/c932992a0fb333e3.jpg",
+            "data/images/fd1a7e02ee4c7bb4.jpg"
+          ]
+        },
+        {
+          "id": "ex_qno1i4fk",
+          "name": "Скручивания и раскручивания",
+          "description": "Руки соединяем сзади за поясницей. Поясница не подключается к работе. Занимаем немного скрученное положение, чтобы выключить поясницу. Постепенно увеличиваем амплитуду движения. Голова прямая, не запрокидывается назад",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/99914fe616b226ca.jpg",
+            "data/images/a43f61a064105d04.jpg"
+          ]
+        },
+        {
+          "id": "ex_k4lz4so1",
+          "name": "Боковые наклоны",
+          "description": "Локти разведены в стороны. Макушка тянется наверх. Голова прямая, не запрокидывается назад и не уезжает вперёд. Поясница не подключается к работе. Трапециевидные мышцы расслаблены",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/ff8fdd782fbc8617.jpg",
+            "data/images/97d795d787f00f0c.jpg"
+          ]
+        },
+        {
+          "id": "ex_wxonn3si",
+          "name": "Раскрытие грудного отдела",
+          "description": "Шейный замок — руки проходят под затылком и пальцы соединяются за шеей. Голова прямая, не запрокидывается назад и не уезжает вперёд. Раскрытие плавное — звено за звеном. При движении глазами следуем за локтями",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/315d9198e547a93f.jpg",
+            "data/images/3bb73317eacd1f9b.jpg"
+          ]
+        },
+        {
+          "id": "ex_3upjuvmv",
+          "name": "Круговые движения",
+          "description": "Шейный замок — руки проходят под затылком и пальцы соединяются за шеей. Голова прямая, не запрокидывается назад и не уезжает вперёд. Круговые движения плавные. Постепенно увеличиваем амплитуду",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/b24d5acd06393c4d.jpg",
+            "data/images/b0d553758bd069d5.jpg"
+          ]
+        },
+        {
+          "id": "ex_l5fyl0y5",
+          "name": "Скручивания и раскручивания",
+          "description": "Встаём от стены на пол метра. Руки прямые, ладони на стене. Не допускаем переразгиба в пояснице и в шее. Амплитуда небольшая. Стараемся, чтобы движение шло через лопатки и грудной отдел и руки использовались как рычаги, без растяжения широчайших мышц спины",
+          "equipment": [
+            "mat",
+            "wall"
+          ],
+          "images": [
+            "data/images/3c28cd369a5fa7b2.jpg",
+            "data/images/f6064c8acb7cf835.jpg"
+          ]
+        },
+        {
+          "id": "ex_cdjdx4de",
+          "name": "Наклоны и скручивания и раскручивания",
+          "description": "Встаём на колено у стенки. Руки за головой и не давят на затылок. Наклоняемся вперёд боковым наклоном и скручиваемся, потом наклоняется назад боковым наклоном и раскручиваемся. Стена помогает делать движение более контролируемо",
+          "equipment": [
+            "mat",
+            "wall"
+          ],
+          "images": [
+            "data/images/556f5f18d096f1ae.jpg",
+            "data/images/fde29946738d9d17.jpg",
+            "data/images/df22afcd434c67b7.jpg",
+            "data/images/e9a0e511ec919e31.jpg"
+          ]
+        },
+        {
+          "id": "ex_wkyna224",
+          "name": "Скручивания и раскручивания",
+          "description": "Встаём спиной к стене. Поясница прижата к стене и не прогибается. Голова прижата к стене. Сводим и разводим руки",
+          "equipment": [
+            "mat",
+            "wall"
+          ],
+          "images": [
+            "data/images/7ff236692d0b95f3.jpg",
+            "data/images/d7a1c9367e887738.jpg"
+          ]
+        },
+        {
+          "id": "ex_luhgtecw",
+          "name": "Ротация плеча",
+          "description": "Встаём спиной к стене. Поясница прижата к стене и не прогибается. Голова прижата к стене. Опускаем и поднимаем согнутые руки через ротацию в плечевом суставе",
+          "equipment": [
+            "mat",
+            "wall"
+          ],
+          "images": [
+            "data/images/f93de8eb9e9c3e95.jpg",
+            "data/images/20ae4df9bcd512a6.jpg"
+          ]
+        },
+        {
+          "id": "ex_amdd63lj",
+          "name": "Скручивания",
+          "description": "Скручиваем ноги влево и вправо. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/5d9fc7d738ff921b.jpg",
+            "data/images/9b632c2866b203b1.jpg",
+            "data/images/4e2dd199a6183f01.jpg",
+            "data/images/1dd0aa8977e50e0e.jpg"
+          ]
+        },
+        {
+          "id": "ex_c39tjmoy",
+          "name": "Скручивания",
+          "description": "Таз поднят над землёй. Скручиваем ноги влево и вправо. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/795ad8a346e6085a.jpg",
+            "data/images/46c02fde252d1aa8.jpg",
+            "data/images/795ad8a346e6085a.jpg",
+            "data/images/70d585b25ac0fb2b.jpg"
+          ]
+        },
+        {
+          "id": "ex_rsbw6n93",
+          "name": "Скручивания",
+          "description": "Лежим на полу, руки разведены и локти на полу. Скручиваем ноги влево и вправо. При скручивании ног противоположная рука должна касаться пола. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/150654f8391a2f32.jpg",
+            "data/images/af2a8df8855ae595.jpg",
+            "data/images/150654f8391a2f32.jpg",
+            "data/images/0ed7b3b4497c9aa1.jpg"
+          ]
+        },
+        {
+          "id": "ex_i6sbpo14",
+          "name": "Скручивания",
+          "description": "Ложимся на живот, руки разведены и локти на полу. Скручиваем ноги влево и вправо. При скручивании ног противоположная рука должна касаться пола. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/06a533fbb6611ff8.jpg",
+            "data/images/223c079c84993222.jpg",
+            "data/images/8a07e1f3fa8650d5.jpg",
+            "data/images/c6467367ec658840.jpg"
+          ]
+        },
+        {
+          "id": "ex_fx4pliru",
+          "name": "Скручивания",
+          "description": "Ложимся на живот, руки разведены и локти на полу. Скручиваем ноги влево и вправо. При скручивании ног противоположная рука должна касаться пола. Поясница прямая и не скручивается. Скручивание в грудном отделе.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/4c1a90a54a543afe.jpg",
+            "data/images/3d3b040980e655b0.jpg",
+            "data/images/4c1a90a54a543afe.jpg",
+            "data/images/846bea629ef78186.jpg"
+          ]
+        },
+        {
+          "id": "ex_k8f6nyp9",
+          "name": "Раскручивания",
+          "description": "Встаём в коленно-локтевую позу. Поясница в нейтрали.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/47e2057dbf859ba3.jpg",
+            "data/images/c53c6144558123aa.jpg"
+          ]
+        },
+        {
+          "id": "ex_4byt2vp4",
+          "name": "Раскручивания",
+          "description": "Опора на локти. Встаём в коленно-локтевую позу. Поясница в нейтрали.",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/a504ebed064028e8.jpg",
+            "data/images/0346c02d1e0c6dac.jpg",
+            "data/images/a504ebed064028e8.jpg",
+            "data/images/1b194882492b43f9.jpg"
+          ]
+        },
+        {
+          "id": "ex_l0i2fxxh",
+          "name": "Раскручивания",
+          "description": "Встаём в коленно-локтевую позу. Поясница в нейтрали. Движение в лопатке. Не подключаем широчайшую мышцу",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/f4030ebde4e35acb.jpg",
+            "data/images/23c8ba69b5960aa3.jpg"
+          ]
+        },
+        {
+          "id": "ex_z71f6adl",
+          "name": "Раскручивания",
+          "description": "Поясница в нейтрали. При раскрытии рука идёт вдоль тела, а не по круговой траектории. Движение в лопатке в ромбовидных мышцах. Не подключаем широчайшую мышцу",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/4f0ede49cc7a4d4d.jpg",
+            "data/images/e85357699bb46795.jpg",
+            "data/images/5f040edb84def253.jpg",
+            "data/images/0c40efde11ee24a2.jpg"
+          ]
+        },
+        {
+          "id": "ex_f1r6eait",
           "name": "Раскрытие и сворачивание",
           "description": "Встаём в коленно-локтевую позу. Поясница в нейтрали. Руками давим на холку. Голова не запрокидывается назад. ТБС не подкручивается, таз остаётся на одном месте. Движение только в верхнем грудном отделе",
           "equipment": [
@@ -16513,7 +16749,7 @@
           ]
         },
         {
-          "id": "ex_e44zutfp",
+          "id": "ex_wyp12ltt",
           "name": "Раскрытие и сворачивание",
           "description": "Поясница в нейтрали. Голова не запрокидывается назад. ТБС не подкручивается, таз остаётся на одном месте. Движение только в верхнем грудном отделе",
           "equipment": [
@@ -16525,7 +16761,7 @@
           ]
         },
         {
-          "id": "ex_byql9p4w",
+          "id": "ex_haz2l04v",
           "name": "Соединение рук",
           "description": "Руки плавно двигаются в одной плоскости (как будто руки прижаты к стене за спиной).",
           "equipment": [
@@ -16541,7 +16777,7 @@
           ]
         },
         {
-          "id": "ex_2ge2oyag",
+          "id": "ex_7kgn5xla",
           "name": "Раскрытие и сворачивание",
           "description": "Поясница в нейтрали. Голова не запрокидывается назад. ТБС не подкручивается, таз остаётся на одном месте. Движение только в верхнем грудном отделе",
           "equipment": [
@@ -16553,7 +16789,7 @@
           ]
         },
         {
-          "id": "ex_dw2hgkrf",
+          "id": "ex_fdkdfxsy",
           "name": "Ротация",
           "description": "Поясница в нейтрали. ТБС не подкручивается, таз остаётся на одном месте. Движение только в верхнем грудном отделе. Если не хватает подвижность руки можно соединить выше: ладони не на трапециях, а на локтях. В прогрессии можно опустить попу на ноги.",
           "equipment": [
@@ -16567,7 +16803,7 @@
           ]
         },
         {
-          "id": "ex_gon21h4i",
+          "id": "ex_v18nkxrb",
           "name": "Растягивание",
           "description": "Закидываем руку за шею и плавно протягиваем её вниз",
           "equipment": [
@@ -16579,7 +16815,7 @@
           ]
         },
         {
-          "id": "ex_g5ycbzur",
+          "id": "ex_50a7upqs",
           "name": "Растягивание",
           "description": "Закидываем руку за спину и плавно протягиваем её вбок за спину",
           "equipment": [
@@ -16591,7 +16827,7 @@
           ]
         },
         {
-          "id": "ex_ypc7y9f9",
+          "id": "ex_ohz2gkue",
           "name": "Раскручивания",
           "description": "Руки на затылке. Раскрываем грудной отдел. Потом раскрываем руки в одной плоскости как у стенки. Сводим руки за спиной. И скрутились в спине. Потом движение в обратную сторону",
           "equipment": [
@@ -16606,7 +16842,7 @@
           ]
         },
         {
-          "id": "ex_61emwsdf",
+          "id": "ex_nm5c19lf",
           "name": "Растягивание",
           "description": "Руки по диагонали. Голова вниз, не задираем её наверх — можно положить лоб на пол. Поднимаем руки вверх, поднятые руки перемещаем для смены диагонали (но на чуть меньшей высоте от пола, чем когда поднимали) ещё раз поднимаем руки и потом опускаем руки на пол. Затем повторяем в обратную сторону",
           "equipment": [
@@ -16621,7 +16857,7 @@
           ]
         },
         {
-          "id": "ex_ez96rui3",
+          "id": "ex_6k0xmnfn",
           "name": "Растягивание",
           "description": "Закидываем руку за спину для замка. Поочерёдно меняем диагональ. В трапеции не должно быть перегрузки",
           "equipment": [
@@ -16634,191 +16870,77 @@
           ]
         },
         {
-          "id": "ex_6m5lf8io",
-          "name": "Скручивания и раскручивания",
-          "description": "Поясница не подключается к работе. Занимаем немного скрученное положение, чтобы выключить поясницу. В движении задействуется только верхняя часть позвоночника и грудного отдела. Постепенно увеличиваем амплитуду движения. Голова прямая, не запрокидывается назад",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/c932992a0fb333e3.jpg",
-            "data/images/fd1a7e02ee4c7bb4.jpg"
-          ]
-        },
-        {
-          "id": "ex_qkrn8f47",
-          "name": "Скручивания и раскручивания",
-          "description": "Руки соединяем сзади за поясницей. Поясница не подключается к работе. Занимаем немного скрученное положение, чтобы выключить поясницу. Постепенно увеличиваем амплитуду движения. Голова прямая, не запрокидывается назад",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/99914fe616b226ca.jpg",
-            "data/images/a43f61a064105d04.jpg"
-          ]
-        },
-        {
-          "id": "ex_js84gy4u",
-          "name": "Боковые наклоны",
-          "description": "Локти разведены в стороны. Макушка тянется наверх. Голова прямая, не запрокидывается назад и не уезжает вперёд. Поясница не подключается к работе. Трапециевидные мышцы расслаблены",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/ff8fdd782fbc8617.jpg",
-            "data/images/97d795d787f00f0c.jpg"
-          ]
-        },
-        {
-          "id": "ex_ka5o153b",
-          "name": "Раскрытие грудного отдела",
-          "description": "Шейный замок — руки проходят под затылком и пальцы соединяются за шеей. Голова прямая, не запрокидывается назад и не уезжает вперёд. Раскрытие плавное — звено за звеном. При движении глазами следуем за локтями",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/315d9198e547a93f.jpg",
-            "data/images/3bb73317eacd1f9b.jpg"
-          ]
-        },
-        {
-          "id": "ex_ro9vcjc8",
-          "name": "Круговые движения",
-          "description": "Шейный замок — руки проходят под затылком и пальцы соединяются за шеей. Голова прямая, не запрокидывается назад и не уезжает вперёд. Круговые движения плавные. Постепенно увеличиваем амплитуду",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/b24d5acd06393c4d.jpg",
-            "data/images/b0d553758bd069d5.jpg"
-          ]
-        },
-        {
-          "id": "ex_qf0uibna",
-          "name": "Скручивания и раскручивания",
-          "description": "Встаём от стены на пол метра. Руки прямые, ладони на стене. Не допускаем переразгиба в пояснице и в шее. Амплитуда небольшая. Стараемся, чтобы движение шло через лопатки и грудной отдел и руки использовались как рычаги, без растяжения широчайших мышц спины",
+          "id": "ex_g10prmwr",
+          "name": "Растягивание",
+          "description": "Закидываем верхнюю руку за спину и потом возвращаем её в обратное положение",
           "equipment": [
             "mat",
-            "wall"
+            "long_band"
           ],
           "images": [
-            "data/images/3c28cd369a5fa7b2.jpg",
-            "data/images/f6064c8acb7cf835.jpg"
+            "data/images/228b4be58be0a93a.jpg",
+            "data/images/b44abdff0adb4fe4.jpg",
+            "data/images/c9977beea60d17d7.jpg"
           ]
         },
         {
-          "id": "ex_u5jj0few",
-          "name": "Наклоны и скручивания и раскручивания",
-          "description": "Встаём на колено у стенки. Руки за головой и не давят на затылок. Наклоняемся вперёд боковым наклоном и скручиваемся, потом наклоняется назад боковым наклоном и раскручиваемся. Стена помогает делать движение более контролируемо",
+          "id": "ex_f9fmvapp",
+          "name": "Растягивание",
+          "description": "Закидываем руки за спину и потом возвращаем их в обратное положение",
           "equipment": [
             "mat",
-            "wall"
+            "long_band"
           ],
           "images": [
-            "data/images/556f5f18d096f1ae.jpg",
-            "data/images/fde29946738d9d17.jpg",
-            "data/images/df22afcd434c67b7.jpg",
-            "data/images/e9a0e511ec919e31.jpg"
+            "data/images/43c37783f35f66a5.jpg",
+            "data/images/23f1ac35602b6085.jpg",
+            "data/images/b57d793d363b8a6a.jpg"
           ]
         },
         {
-          "id": "ex_r1o8ahh2",
-          "name": "Скручивания и раскручивания",
-          "description": "Встаём спиной к стене. Поясница прижата к стене и не прогибается. Голова прижата к стене. Сводим и разводим руки",
+          "id": "ex_is1gzp7m",
+          "name": "Наклоны",
+          "description": "Руки пытаются растянуть полотенце в разные стороны. Шея прямая — макушка тянется наверх. Поясница в нейтрали, не подключается. Наклоняемся в одну сторону потом в другую",
           "equipment": [
             "mat",
-            "wall"
+            "long_band"
           ],
           "images": [
-            "data/images/7ff236692d0b95f3.jpg",
-            "data/images/d7a1c9367e887738.jpg"
+            "data/images/bef0d823dfb67f0d.jpg",
+            "data/images/1b464111dbbf3768.jpg",
+            "data/images/9abc8eb0c26742a2.jpg"
           ]
         },
         {
-          "id": "ex_88onc1fr",
-          "name": "Ротация плеча",
-          "description": "Встаём спиной к стене. Поясница прижата к стене и не прогибается. Голова прижата к стене. Опускаем и поднимаем согнутые руки через ротацию в плечевом суставе",
+          "id": "ex_9od89dp0",
+          "name": "Растягивание",
+          "description": "Узких захват полотенца. Отводим руки в одну строну. Рука с этой стороны оттягивает полотенце, тем самым растягивая противоположную сторону",
           "equipment": [
             "mat",
-            "wall"
+            "long_band"
           ],
           "images": [
-            "data/images/f93de8eb9e9c3e95.jpg",
-            "data/images/20ae4df9bcd512a6.jpg"
+            "data/images/eec8264dc5c2bdc2.jpg",
+            "data/images/45b8956a21641eef.jpg"
           ]
         },
         {
-          "id": "ex_qxcj49vc",
-          "name": "Скручивания",
-          "description": "Скручиваем ноги влево и вправо. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
+          "id": "ex_m580gk7m",
+          "name": "Растягивание",
+          "description": "Нижняя рука плавно тянет вниз. Потом верхняя рука плавно тянет вверх",
           "equipment": [
-            "mat"
+            "mat",
+            "long_band"
           ],
           "images": [
-            "data/images/5d9fc7d738ff921b.jpg",
-            "data/images/9b632c2866b203b1.jpg",
-            "data/images/4e2dd199a6183f01.jpg",
-            "data/images/1dd0aa8977e50e0e.jpg"
+            "data/images/c6d62345b75b62d9.jpg",
+            "data/images/8e5247087f131762.jpg",
+            "data/images/34351b889917b479.jpg",
+            "data/images/ecaa0ccbdaf536e4.jpg"
           ]
         },
         {
-          "id": "ex_zupmuf3x",
-          "name": "Скручивания",
-          "description": "Таз поднят над землёй. Скручиваем ноги влево и вправо. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/795ad8a346e6085a.jpg",
-            "data/images/46c02fde252d1aa8.jpg",
-            "data/images/795ad8a346e6085a.jpg",
-            "data/images/70d585b25ac0fb2b.jpg"
-          ]
-        },
-        {
-          "id": "ex_bentsv2n",
-          "name": "Скручивания",
-          "description": "Лежим на полу, руки разведены и локти на полу. Скручиваем ноги влево и вправо. При скручивании ног противоположная рука должна касаться пола. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/150654f8391a2f32.jpg",
-            "data/images/af2a8df8855ae595.jpg",
-            "data/images/150654f8391a2f32.jpg",
-            "data/images/0ed7b3b4497c9aa1.jpg"
-          ]
-        },
-        {
-          "id": "ex_nsro0tc6",
-          "name": "Скручивания",
-          "description": "Ложимся на живот, руки разведены и локти на полу. Скручиваем ноги влево и вправо. При скручивании ног противоположная рука должна касаться пола. Колени должны быть на одном уровне (верхнее колено должно догонять нижнее). Поясница прямая и не скручивается. Скручивание в грудном отделе.",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/06a533fbb6611ff8.jpg",
-            "data/images/223c079c84993222.jpg",
-            "data/images/8a07e1f3fa8650d5.jpg",
-            "data/images/c6467367ec658840.jpg"
-          ]
-        },
-        {
-          "id": "ex_d184jtlq",
-          "name": "Скручивания",
-          "description": "Ложимся на живот, руки разведены и локти на полу. Скручиваем ноги влево и вправо. При скручивании ног противоположная рука должна касаться пола. Поясница прямая и не скручивается. Скручивание в грудном отделе.",
-          "equipment": [
-            "mat"
-          ],
-          "images": [
-            "data/images/4c1a90a54a543afe.jpg",
-            "data/images/3d3b040980e655b0.jpg",
-            "data/images/4c1a90a54a543afe.jpg",
-            "data/images/846bea629ef78186.jpg"
-          ]
-        },
-        {
-          "id": "ex_mu3hom2j",
+          "id": "ex_nqdhe094",
           "name": "Растягивание",
           "description": "В начальном положении руки спереди и ладони внутрь, сводим руки назад и ладони выкручиваем наружу. И потом движение в обратную сторону",
           "equipment": [
@@ -16831,7 +16953,7 @@
           ]
         },
         {
-          "id": "ex_kdpm4syw",
+          "id": "ex_bk33po0p",
           "name": "Сведение лопаток и выпрямление рук",
           "description": "Отводим лопатки и поднимаем руки. Выпрямляем и обратно сгибаем руки вперёд-назад",
           "equipment": [
@@ -16843,7 +16965,7 @@
           ]
         },
         {
-          "id": "ex_obn1nl1x",
+          "id": "ex_dq1g1i7x",
           "name": "Сведение лопаток раскручивание рук",
           "description": "Отводим лопатки и поднимаем руки, кладём ладони на голову. Выпрямляем руки и разводим их в сторону",
           "equipment": [
@@ -16855,7 +16977,7 @@
           ]
         },
         {
-          "id": "ex_q1rt8kov",
+          "id": "ex_bnn639s9",
           "name": "Сведение лопаток скручивания рук",
           "description": "Кулаками упираемся в бока. Голова лежит на коврике. Сводим лопатки и поднимаем локти вверх.",
           "equipment": [
@@ -16867,7 +16989,7 @@
           ]
         },
         {
-          "id": "ex_4p6d3jsz",
+          "id": "ex_vxuil83m",
           "name": "Плечевой замок",
           "description": "Скручиваем руки в плечевой замок. Попеременно меняем стороны. Если не дотягиваемся пальцами легко, то уменьшаем амплитуду. Движение выполняется плавно.",
           "equipment": [
@@ -16883,154 +17005,202 @@
       ],
       "complexes": [
         {
-          "id": "cx_tfkruct3",
+          "id": "cx_bsdp9evk",
           "enabled": true,
           "items": [
             {
-              "id": "ci_4dui4w0s",
-              "exerciseId": "ex_cmqm12bk"
+              "id": "ci_foq6ell5",
+              "exerciseId": "ex_m4aeec9l"
             },
             {
-              "id": "ci_8o2rsccd",
-              "exerciseId": "ex_e44zutfp"
+              "id": "ci_60df8khn",
+              "exerciseId": "ex_qno1i4fk"
             },
             {
-              "id": "ci_5y0e1cqj",
-              "exerciseId": "ex_byql9p4w"
+              "id": "ci_pub9syrx",
+              "exerciseId": "ex_k4lz4so1"
             },
             {
-              "id": "ci_yzygh0az",
-              "exerciseId": "ex_2ge2oyag"
+              "id": "ci_hfrnobu4",
+              "exerciseId": "ex_wxonn3si"
             },
             {
-              "id": "ci_3tvqre6z",
-              "exerciseId": "ex_dw2hgkrf"
+              "id": "ci_djrq8ri4",
+              "exerciseId": "ex_3upjuvmv"
             }
           ]
         },
         {
-          "id": "cx_7nd7eoeq",
+          "id": "cx_qvs5pmfe",
           "enabled": true,
           "items": [
             {
-              "id": "ci_rgxxhyxb",
-              "exerciseId": "ex_gon21h4i"
+              "id": "ci_96wr73cr",
+              "exerciseId": "ex_l5fyl0y5"
             },
             {
-              "id": "ci_afxvoa3p",
-              "exerciseId": "ex_g5ycbzur"
+              "id": "ci_g32mrokq",
+              "exerciseId": "ex_cdjdx4de"
             },
             {
-              "id": "ci_wulucipu",
-              "exerciseId": "ex_ypc7y9f9"
+              "id": "ci_3g0jd04w",
+              "exerciseId": "ex_wkyna224"
             },
             {
-              "id": "ci_q6chmjx9",
-              "exerciseId": "ex_61emwsdf"
-            },
-            {
-              "id": "ci_jkvdwv0y",
-              "exerciseId": "ex_ez96rui3"
+              "id": "ci_6fj12tcf",
+              "exerciseId": "ex_luhgtecw"
             }
           ]
         },
         {
-          "id": "cx_kg3ttgu9",
+          "id": "cx_il1s92hv",
           "enabled": true,
           "items": [
             {
-              "id": "ci_c35oc2v0",
-              "exerciseId": "ex_6m5lf8io"
+              "id": "ci_v2rx9fjw",
+              "exerciseId": "ex_amdd63lj"
             },
             {
-              "id": "ci_o17x2wt7",
-              "exerciseId": "ex_qkrn8f47"
+              "id": "ci_n64piws3",
+              "exerciseId": "ex_c39tjmoy"
             },
             {
-              "id": "ci_2bkh1py9",
-              "exerciseId": "ex_js84gy4u"
+              "id": "ci_e3f9r8dd",
+              "exerciseId": "ex_rsbw6n93"
             },
             {
-              "id": "ci_1566w6jn",
-              "exerciseId": "ex_ka5o153b"
+              "id": "ci_wn8m0b2k",
+              "exerciseId": "ex_i6sbpo14"
             },
             {
-              "id": "ci_o53o5wxb",
-              "exerciseId": "ex_ro9vcjc8"
+              "id": "ci_of8anumm",
+              "exerciseId": "ex_fx4pliru"
             }
           ]
         },
         {
-          "id": "cx_aglghe24",
+          "id": "cx_ezgeilak",
           "enabled": true,
           "items": [
             {
-              "id": "ci_flxx32ou",
-              "exerciseId": "ex_qf0uibna"
+              "id": "ci_92d5afhd",
+              "exerciseId": "ex_k8f6nyp9"
             },
             {
-              "id": "ci_t37ikusr",
-              "exerciseId": "ex_u5jj0few"
+              "id": "ci_7abxukkt",
+              "exerciseId": "ex_4byt2vp4"
             },
             {
-              "id": "ci_7xrry87g",
-              "exerciseId": "ex_r1o8ahh2"
+              "id": "ci_l9x54sb6",
+              "exerciseId": "ex_l0i2fxxh"
             },
             {
-              "id": "ci_66uc4hy2",
-              "exerciseId": "ex_88onc1fr"
+              "id": "ci_pjss94vj",
+              "exerciseId": "ex_z71f6adl"
             }
           ]
         },
         {
-          "id": "cx_vsdpahnh",
+          "id": "cx_azzwsa6w",
           "enabled": true,
           "items": [
             {
-              "id": "ci_s81cdi31",
-              "exerciseId": "ex_qxcj49vc"
+              "id": "ci_uakmajdd",
+              "exerciseId": "ex_f1r6eait"
             },
             {
-              "id": "ci_692c8scg",
-              "exerciseId": "ex_zupmuf3x"
+              "id": "ci_dg4ueoow",
+              "exerciseId": "ex_wyp12ltt"
             },
             {
-              "id": "ci_clrgcisy",
-              "exerciseId": "ex_bentsv2n"
+              "id": "ci_huq065bo",
+              "exerciseId": "ex_haz2l04v"
             },
             {
-              "id": "ci_7ncuijrp",
-              "exerciseId": "ex_nsro0tc6"
+              "id": "ci_5b5n0ug5",
+              "exerciseId": "ex_7kgn5xla"
             },
             {
-              "id": "ci_hqlzjh2a",
-              "exerciseId": "ex_d184jtlq"
+              "id": "ci_ctti9mo9",
+              "exerciseId": "ex_fdkdfxsy"
             }
           ]
         },
         {
-          "id": "cx_spbfeoqc",
+          "id": "cx_a3fcfrtf",
           "enabled": true,
           "items": [
             {
-              "id": "ci_6uz5dt2k",
-              "exerciseId": "ex_mu3hom2j"
+              "id": "ci_m0vt3sh9",
+              "exerciseId": "ex_v18nkxrb"
             },
             {
-              "id": "ci_igzmedji",
-              "exerciseId": "ex_kdpm4syw"
+              "id": "ci_5gvdatfs",
+              "exerciseId": "ex_50a7upqs"
             },
             {
-              "id": "ci_yhf1g899",
-              "exerciseId": "ex_obn1nl1x"
+              "id": "ci_4xzjdosw",
+              "exerciseId": "ex_ohz2gkue"
             },
             {
-              "id": "ci_kglcqsiu",
-              "exerciseId": "ex_q1rt8kov"
+              "id": "ci_l5bezfh0",
+              "exerciseId": "ex_nm5c19lf"
             },
             {
-              "id": "ci_llpxp6v6",
-              "exerciseId": "ex_4p6d3jsz"
+              "id": "ci_q6tqal08",
+              "exerciseId": "ex_6k0xmnfn"
+            }
+          ]
+        },
+        {
+          "id": "cx_wv54ttnb",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_ib2y99jd",
+              "exerciseId": "ex_g10prmwr"
+            },
+            {
+              "id": "ci_7t2q8vf3",
+              "exerciseId": "ex_f9fmvapp"
+            },
+            {
+              "id": "ci_9ojh3pwp",
+              "exerciseId": "ex_is1gzp7m"
+            },
+            {
+              "id": "ci_nlkk6o3z",
+              "exerciseId": "ex_9od89dp0"
+            },
+            {
+              "id": "ci_6khu2pzx",
+              "exerciseId": "ex_m580gk7m"
+            }
+          ]
+        },
+        {
+          "id": "cx_r433hcaa",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_lvim9z8e",
+              "exerciseId": "ex_nqdhe094"
+            },
+            {
+              "id": "ci_5wfnvu9w",
+              "exerciseId": "ex_bk33po0p"
+            },
+            {
+              "id": "ci_5ngchlat",
+              "exerciseId": "ex_dq1g1i7x"
+            },
+            {
+              "id": "ci_n2e3dxm4",
+              "exerciseId": "ex_bnn639s9"
+            },
+            {
+              "id": "ci_bx5g0zgi",
+              "exerciseId": "ex_vxuil83m"
             }
           ]
         }
