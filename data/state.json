@@ -1271,6 +1271,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-11-18",
+      "scheduleMode": "week",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 2,
       "includeWeekends": false
     },
@@ -5417,6 +5425,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-10-05",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 2,
       "includeWeekends": false
     },
@@ -6797,6 +6813,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-11-05",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": false
     },
@@ -8422,6 +8446,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-11-04",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": false
     },
@@ -10967,6 +10999,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-11-17",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": false
     },
@@ -11680,6 +11720,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-11-12",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": false
     },
@@ -13017,6 +13065,14 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-10-22",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 2,
       "includeWeekends": false
     },
@@ -13484,6 +13540,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-05",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": false
     },
@@ -14203,6 +14267,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-11-30",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 2,
       "includeWeekends": false
     },
@@ -15546,6 +15618,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-05",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": true
     },
@@ -16089,6 +16169,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-04",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": true
     },
@@ -17469,6 +17557,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-11-26",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": false
     },
@@ -18726,6 +18822,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-05",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": true
     },
@@ -19643,6 +19747,14 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-03",
+      "scheduleMode": "interval",
+      "weekDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
       "intervalDays": 1,
       "includeWeekends": true
     }
