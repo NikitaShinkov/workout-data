@@ -13076,70 +13076,406 @@
       "name": "Грудь и плечи",
       "exercises": [
         {
-          "id": "ex_9zn62mf7",
-          "name": "Движение лопаток вперёд-назад",
-          "description": "Не подключаем грудные мышцы, работа только в лопатках",
+          "id": "ex_tsku814g",
+          "name": "МФР спины",
+          "description": "Руки за головой или на груди. Не перенапрягаем ключицу. Поясницу не прокатываем. Выше поясницы делим спину на три участка и по очереди их прокатываем.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/7bddfa5a7ca05d74.jpg",
+            "data/images/0db77bdc347c3fed.jpg"
+          ]
+        },
+        {
+          "id": "ex_jrjcp6zd",
+          "name": "МФР спины",
+          "description": "Руки за головой. Рол на месте. Раскрываем грудной отдел. Выше поясницы делим спину на три участка и по очереди их прокатываем.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/7ac6d087ce49ecc4.jpg",
+            "data/images/b243a4d3c00751a3.jpg"
+          ]
+        },
+        {
+          "id": "ex_sjac0fon",
+          "name": "Боковые наклоны",
+          "description": "Макушку головы вытягиваем вперёд. Не компенсируем наклон сгибанием шеи — шея прямая, нейтральное положение головы. Выше поясницы делим спину на два/три участка и по очереди их прокатываем.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/88e80adcb216e5b2.jpg",
+            "data/images/752254bb230161fd.jpg"
+          ]
+        },
+        {
+          "id": "ex_cngzbmjo",
+          "name": "Ротация",
+          "description": "Нейтральное положение головы, живот собран. Поясница прямая, ротация только в грудном отделе. Выше поясницы делим спину на два/три участка и по очереди их прокатываем.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/92e6fb896f4f30a8.jpg",
+            "data/images/2a96b6bf61a80da9.jpg"
+          ]
+        },
+        {
+          "id": "ex_jm5s3s1j",
+          "name": "Наклоны",
+          "description": "В нижнем положении стараемся полностью выпрямлять спину. Движение плавное",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/19a1622b074868c5.jpg",
+            "data/images/8639d7eec80d15cd.jpg"
+          ]
+        },
+        {
+          "id": "ex_vk4afjpa",
+          "name": "Приведение лопатки",
+          "description": "Голову кладём на руку, чтобы не напрягать шею. Прижимаем лопатку к позвоночнику одновременно рол прокатываем к себе",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/d2411d78bf3f8b40.jpg",
+            "data/images/903fba0f5b1bc1f0.jpg"
+          ]
+        },
+        {
+          "id": "ex_i65xzyq3",
+          "name": "Приведение лопатки",
+          "description": "Широчайшая мышца не включается. Локоть прямой, без сгибаний. Лопатка скользит по грудной клетке.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/d658b2813876c9e7.jpg",
+            "data/images/246c61734699db4b.jpg"
+          ]
+        },
+        {
+          "id": "ex_h1yanwae",
+          "name": "Приведение лопатки и ротация в плечевом суставе",
+          "description": "Голову кладём на руку, чтобы не напрягать шею. В начальном положении проворачиваем плечо, чтобы большой палец указывал вниз. Прижимаем лопатку к позвоночнику и параллельно разворачиваем плечо, чтобы большой палец смотрел вверх, одновременно рол прокатываем к себе. Широчайшая мышца не включается.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/5d752d32b6341c0f.jpg",
+            "data/images/d9c875e8cd5d7d86.jpg"
+          ]
+        },
+        {
+          "id": "ex_58c6179u",
+          "name": "Приведение лопатки и ротация в плечевом суставе",
+          "description": "Широчайшая мышца не включается. Локоть прямой, без сгибаний. В начальном положении проворачиваем плечо, чтобы большой палец указывал вниз.  Лопатка скользит по грудной клетке, параллельно разворачиваем плечо, чтобы большой палец смотрел вверх.",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/47ae806d34567fa8.jpg",
+            "data/images/38fbe5d7685fcdfe.jpg"
+          ]
+        },
+        {
+          "id": "ex_uzlzks76",
+          "name": "Приведение лопатки и ротация в плечевом суставе и разгибание грудного отдела",
+          "description": "Макушка тянется вперёд. Разгибание не в пояснице, а в грудном отделе. Широчайшая мышца не включается. Локоть прямой, без сгибаний. В начальном положении проворачиваем плечо, чтобы большой палец указывал вниз. Лопатка скользит по грудной клетке, параллельно разворачиваем плечо, чтобы большой палец смотрел вверх. Обе руки разворачиваются и сворачиваются синхронно",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/1dc8373276612633.jpg",
+            "data/images/8fe6e608e71c72a6.jpg"
+          ]
+        },
+        {
+          "id": "ex_y9wt4hal",
+          "name": "Наружная ротация",
+          "description": "Выполняется в плечевом суставе. Не подключаем спину, шею и трапецию. Если сложно удерживаться положение плеча, можно ладонь второй руки положить сверху на плечо",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/026297456e842f89.jpg",
+            "data/images/a9291d634531bcc0.jpg"
+          ]
+        },
+        {
+          "id": "ex_daewcavq",
+          "name": "Наружная ротация",
+          "description": "Выполняется в плечевом суставе. Не подключаем спину, шею и трапецию. Если сложно удерживаться положение плеча, можно ладонь второй руки положить сверху на плечо",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/2b9dab28db2e5318.jpg",
+            "data/images/6f27b5f75654130c.jpg"
+          ]
+        },
+        {
+          "id": "ex_3c8p6twh",
+          "name": "Отшагивания вперёд и назад со стабильным плечом",
+          "description": "Отшагиваем назад от резинки с удержанием повёрнутой руки, потом обратно шагаем вперед к резинке",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/e94e826543947c3f.jpg",
+            "data/images/62724c82d55f1b63.jpg",
+            "data/images/726ca50d995b2b91.jpg",
+            "data/images/14e11f62b18449d3.jpg"
+          ]
+        },
+        {
+          "id": "ex_7m0wx8q9",
+          "name": "Отшагивания вбок со стабильным плечом",
+          "description": "Отшагиваем вбок от резинки с удержанием повёрнутой руки, потом обратно шагаем к рещзинке",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/c83fd8a0c603ef88.jpg",
+            "data/images/dcac6732373b2dd2.jpg",
+            "data/images/6cb22430ceb4e479.jpg",
+            "data/images/f18191f294097238.jpg"
+          ]
+        },
+        {
+          "id": "ex_3kj2jt9x",
+          "name": "Разворот туловища относительно плеча со стабильным плечом",
+          "description": "Поворачиваем с шагом туловище относительно неподвижной согнутой руки",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/2f6d9b6638cebd6e.jpg",
+            "data/images/6890d4857b5a1f58.jpg"
+          ]
+        },
+        {
+          "id": "ex_uhzxc7zj",
+          "name": "Наклоны головы",
+          "description": "Выполняем медленно. Можно устанавливать рол в двух местах — под затылочной костью и ниже ближе к трапеции",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/c726adc30f590771.jpg",
+            "data/images/10f4af5085c9b3d1.jpg"
+          ]
+        },
+        {
+          "id": "ex_bcxr0m5n",
+          "name": "Повороты головы",
+          "description": "Выполняем медленно. Можно устанавливать рол в двух местах — под затылочной костью и ниже ближе к трапеции",
+          "equipment": [
+            "mat",
+            "roller"
+          ],
+          "images": [
+            "data/images/4a0af60e68c94e8f.jpg",
+            "data/images/b893550fcdd9fd24.jpg"
+          ]
+        },
+        {
+          "id": "ex_8hrgrw9y",
+          "name": "Вытягивание и втягивание головы",
+          "description": "Руки стабильны и на месте. Движение выполняется за счёт мышц шеи, стараемся не подключать мышцы ключицы.",
           "equipment": [
             "mat",
             "long_band"
           ],
           "images": [
-            "data/images/c482ca3af8219009.jpg",
-            "data/images/6bbdb8bbef491ac7.jpg"
+            "data/images/f1929ae6781b87b0.jpg",
+            "data/images/3a672241c95260a5.jpg"
           ]
         },
         {
-          "id": "ex_hfeh2627",
-          "name": "Отжимая через передние зубчатые мышцы",
-          "description": "Не подключаем грудные мышцы, работа только в лопатках",
+          "id": "ex_mke2k61q",
+          "name": "Удерживание ленты головой",
+          "description": "Голова стабильна и на месте. Выпрямляем руки",
           "equipment": [
             "mat",
             "long_band"
           ],
           "images": [
-            "data/images/62ba46b93a576925.jpg",
-            "data/images/39a6d4cae7cb5e5f.jpg"
+            "data/images/affffccd6ef4814b.jpg",
+            "data/images/f419224df0ed637f.jpg"
           ]
         },
         {
-          "id": "ex_wq5mhtp2",
-          "name": "Отжимая через передние зубчатые мышцы",
-          "description": "Не подключаем грудные мышцы, работа только в лопатках. Если с прямыми ногами тяжело, можно поставить колени на пол",
+          "id": "ex_b58wnnn7",
+          "name": "Подъём головы",
+          "description": "Движение выполняется лопатками, глубокими сгибателями шеи и разгибателями грудного отдела позвоночника",
           "equipment": [
-            "mat"
+            "mat",
+            "long_band"
           ],
           "images": [
-            "data/images/9608d9fc14d7d3bd.jpg",
-            "data/images/d3e8b1cbe96961c1.jpg"
+            "data/images/8e0886292e0e741f.jpg",
+            "data/images/cdc3f089700cdcdc.jpg"
           ]
         },
         {
-          "id": "ex_ehfyefg2",
-          "name": "Статика передних зубчатых мышц",
-          "description": "Поочерёдно поднимаем руки — касаемся ладонью противоположного плеча.\nДержим центр. Если с прямыми ногами тяжело, можно поставить колени на пол",
+          "id": "ex_71b5ggdb",
+          "name": "Внутренняя ротация",
+          "description": "Движение только внутри плечевого сустава без подключения грудной и широчайшей мышцы спины",
           "equipment": [
-            "mat"
+            "mat",
+            "long_band"
           ],
           "images": [
-            "data/images/beb1cd526c0be376.jpg",
-            "data/images/66e0efaddd72dfe1.jpg",
-            "data/images/6f78b81d9be2c74a.jpg"
+            "data/images/688fbf55dac30e62.jpg",
+            "data/images/fff80087a7e8ffb2.jpg"
           ]
         },
         {
-          "id": "ex_2h9kwvpc",
-          "name": "Вращение относительно плеча",
-          "description": "Держим центр",
+          "id": "ex_b0lp5s9j",
+          "name": "Внутренняя ротация",
+          "description": "Движение только внутри плечевого сустава без подключения грудной и широчайшей мышцы спины",
           "equipment": [
-            "mat"
+            "mat",
+            "long_band"
           ],
           "images": [
-            "data/images/7a05c0fd9f4063bc.jpg",
-            "data/images/9481649263a82efc.jpg"
+            "data/images/81b68626e36f1706.jpg",
+            "data/images/5b0b66506b2305dc.jpg"
           ]
         },
         {
-          "id": "ex_62lvrwg1",
+          "id": "ex_3s88e0nh",
+          "name": "Шагания",
+          "description": "Если некомфортно, можно сделать угол наклона локтя меньше. Контролируем стабильность",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/13183ca4718519a0.jpg",
+            "data/images/0d70a26c972ebc3d.jpg",
+            "data/images/570b8b708ca6e0d3.jpg"
+          ]
+        },
+        {
+          "id": "ex_1lpn1at7",
+          "name": "Шагания",
+          "description": "Если некомфортно, можно сделать угол наклона локтя меньше. Контролируем стабильность",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/9b6e11413fa39264.jpg",
+            "data/images/f838f9db471c32f2.jpg",
+            "data/images/77c4cf01f4f9e56b.jpg"
+          ]
+        },
+        {
+          "id": "ex_d8rnstgx",
+          "name": "Скручивания и шаг",
+          "description": "Если некомфортно, можно сделать угол наклона локтя меньше. Контролируем стабильность",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/2eeaa93f93d6b7d6.jpg",
+            "data/images/789c56d237aa9990.jpg",
+            "data/images/0719ae9cfc39d63b.jpg"
+          ]
+        },
+        {
+          "id": "ex_3m3oy5bh",
+          "name": "Отведение и наружная  ротация",
+          "description": "",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/147ec9e9016d069d.jpg",
+            "data/images/bd88e524cf17a96c.jpg",
+            "data/images/8178024c5970dbbf.jpg"
+          ]
+        },
+        {
+          "id": "ex_923lkrxv",
+          "name": "Отведение и наружная  ротация и шагания",
+          "description": "Сначала отведение, фиксируем руку в верхнем положении, шагаем, затем медленно опускаем руку в исходное положение",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/4193cd12b81a0836.jpg",
+            "data/images/dd5b3a3bcb701ce7.jpg",
+            "data/images/11a20d081852553a.jpg",
+            "data/images/727baaf4ebd15b74.jpg",
+            "data/images/3fb398ae36f7ab2e.jpg",
+            "data/images/5035f915792e0ae9.jpg"
+          ]
+        },
+        {
+          "id": "ex_92os4ew5",
+          "name": "Отведение и наружная  ротация",
+          "description": "Грудной отдел стабилен, не перезгибается. В конце при подъёме рук лопатки опускаются вниз",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/9dac8ecb269ccd1d.jpg",
+            "data/images/0ba423081cad3f79.jpg",
+            "data/images/fe09132bc48b78d2.jpg"
+          ]
+        },
+        {
+          "id": "ex_iohv6c9u",
+          "name": "Стадодинамика и отведение и наружная  ротация",
+          "description": "При подъёме и опускании прямые руки разводим с сводим в небольшой амплитуде",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/b3a6ca717fbf96af.jpg",
+            "data/images/c36c7ce23358122b.jpg",
+            "data/images/40227135da80db75.jpg"
+          ]
+        },
+        {
+          "id": "ex_drja5bn7",
+          "name": "Подъёмы с разведением и наружней ротацией",
+          "description": "Не закидываем голову наверх, макушка смотрит вперёд.",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/4bd957fba628c848.jpg",
+            "data/images/e61bad7fb315a1ff.jpg"
+          ]
+        },
+        {
+          "id": "ex_2y9nc25w",
           "name": "Ротация",
           "description": "Нога давит на рол и не отрывается. Контроль стабильности поясницы. Пытаемся делать только грудным отделом",
           "equipment": [
@@ -13152,7 +13488,7 @@
           ]
         },
         {
-          "id": "ex_r35dsk9e",
+          "id": "ex_pzjstk72",
           "name": "Ротация",
           "description": "Поясничный замок в z-позиции. Задней рукой обхватываем заднюю ногу. Контроль стабильности поясницы. Пытаемся делать только грудным отделом",
           "equipment": [
@@ -13166,7 +13502,7 @@
           ]
         },
         {
-          "id": "ex_8fxzfatj",
+          "id": "ex_wksnnuil",
           "name": "Ротация",
           "description": "Контроль стабильности поясницы без скрутки. Пытаемся делать только грудным отделом. Лопатка отжата и неподвижна на опорной руке.",
           "equipment": [
@@ -13179,7 +13515,7 @@
           ]
         },
         {
-          "id": "ex_x402ksfm",
+          "id": "ex_f550fxcg",
           "name": "Ротация",
           "description": "Контроль стабильности поясницы без скрутки. Лопатка выжимает туловище наверх. Работает и лопатка и грудной отдел",
           "equipment": [
@@ -13191,7 +13527,7 @@
           ]
         },
         {
-          "id": "ex_rt9700mz",
+          "id": "ex_6x1au3ng",
           "name": "Ротация",
           "description": "Контроль стабильности поясницы без скрутки. Лопатка выжимает туловище наверх. Работает и лопатка и грудной отдел. Лопатку неопорной руки выключаем, прижимая руку к затылку.",
           "equipment": [
@@ -13203,7 +13539,291 @@
           ]
         },
         {
-          "id": "ex_0n8f51mh",
+          "id": "ex_7vdyorxr",
+          "name": "Наружная ротация",
+          "description": "Наружная ротация концентрически (быстро), отшагиваем назад, потом внутренняя ротация эксцентрически (медленно) и затем шагаем обратно вперёд",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/97804e8ee4e7e955.jpg",
+            "data/images/49d4a6901572660e.jpg",
+            "data/images/0fe7dc6040730af4.jpg",
+            "data/images/6bd25330cda84045.jpg",
+            "data/images/b5365121892b56d7.jpg",
+            "data/images/f8ff31a99b38fb75.jpg"
+          ]
+        },
+        {
+          "id": "ex_xupj1tkk",
+          "name": "Наружная ротация",
+          "description": "Внутренняя ротация концентрически (быстро), шагаем вперёд, потом наружная ротация эксцентрически (медленно) и затем шагаем обратно назад",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/0f36d351ddb1a984.jpg",
+            "data/images/6572a42bc350a87f.jpg",
+            "data/images/ad13ea9b02bb1bd7.jpg",
+            "data/images/8df6517a2fc1a994.jpg",
+            "data/images/c0bfa4f7b09d226f.jpg",
+            "data/images/534bf548ed62d00a.jpg"
+          ]
+        },
+        {
+          "id": "ex_plmpcmd8",
+          "name": "Наружная ротация",
+          "description": "Наружная ротация концентрически (быстро), отшагиваем вбок, потом внутренняя ротация эксцентрически (медленно) и затем шагаем обратно вбок",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/03e281571824ae9a.jpg",
+            "data/images/09def667756bd7f0.jpg",
+            "data/images/ea239af1e4e19e1c.jpg",
+            "data/images/4c76a0c64265be98.jpg",
+            "data/images/ac665f3fb96b72b5.jpg",
+            "data/images/fdcaae9eeb30e554.jpg"
+          ]
+        },
+        {
+          "id": "ex_ej0sg348",
+          "name": "Наружная ротация",
+          "description": "Внутренняя ротация концентрически (быстро), шагаем вбок, потом наружная ротация эксцентрически (медленно) и затем шагаем обратно вбок",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/0afc4ca4bcc8781a.jpg",
+            "data/images/5115889bceb9e489.jpg",
+            "data/images/591a14aef174d3fc.jpg",
+            "data/images/13ca7382ba10d5c5.jpg",
+            "data/images/2da0133ef17936f6.jpg",
+            "data/images/9193efed04ae4ac2.jpg"
+          ]
+        },
+        {
+          "id": "ex_fsdhdqjd",
+          "name": "Наружная ротация",
+          "description": "Наружная ротация концентрически (быстро), отшагиваем вбок, потом внутренняя ротация эксцентрически (медленно) и затем шагаем обратно вбок",
+          "equipment": [
+            "long_band"
+          ],
+          "images": [
+            "data/images/6c449344e855e0fe.jpg",
+            "data/images/91c8f294fe395024.jpg",
+            "data/images/d1917296ab1fb1cd.jpg",
+            "data/images/7d895f6c449c4a7f.jpg",
+            "data/images/21f232b68d87cbc7.jpg",
+            "data/images/cf72e427e422bc72.jpg"
+          ]
+        },
+        {
+          "id": "ex_8nojt2qh",
+          "name": "Приведение лопаток",
+          "description": "Шея и спина ровные, в груди прогиб",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/06035c5c9226fee3.jpg",
+            "data/images/e6dbe0fb439a0241.jpg"
+          ]
+        },
+        {
+          "id": "ex_divs2h55",
+          "name": "Подъёмы рук",
+          "description": "Шея и спина ровные, в груди прогиб. Не включаем спину.",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/2bf3dd240ecc9778.jpg",
+            "data/images/cef59c295d12fc01.jpg"
+          ]
+        },
+        {
+          "id": "ex_tecmedq3",
+          "name": "Наружная ротация",
+          "description": "Шея и спина ровные, в груди прогиб. Не включаем спину. Не подтягиваем плечи к ушам",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/96b9b846f9a91c67.jpg",
+            "data/images/78a8139b4289b8aa.jpg"
+          ]
+        },
+        {
+          "id": "ex_kc4wyzb1",
+          "name": "Раскручивание и подъёмы рук",
+          "description": "Сначала скручиваемся. Поясницу при раскручивании не переизгибаем. Работа за счёт лопаток и плечевых суставов",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/e9375270afaaaa0f.jpg",
+            "data/images/02cc06eb325ea7d0.jpg",
+            "data/images/47ab9287f9f7f2a7.jpg",
+            "data/images/7958abf4de00410e.jpg"
+          ]
+        },
+        {
+          "id": "ex_io2dgu4s",
+          "name": "Приведение лопаток, ротация и подъёмы рук",
+          "description": "Шея и спина ровные, в груди прогиб. Не включаем спину. Не подтягиваем плечи к ушам",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/f8a81b3b56265a1a.jpg",
+            "data/images/25a817abc423e31a.jpg",
+            "data/images/a7ca0970fb83585c.jpg",
+            "data/images/851970e1c6b0f94d.jpg"
+          ]
+        },
+        {
+          "id": "ex_ydk6e4oz",
+          "name": "Движение лопаток вперёд-назад",
+          "description": "Не подключаем грудные мышцы, работа только в лопатках",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/c482ca3af8219009.jpg",
+            "data/images/6bbdb8bbef491ac7.jpg"
+          ]
+        },
+        {
+          "id": "ex_8xf6tikk",
+          "name": "Отжимая через передние зубчатые мышцы",
+          "description": "Не подключаем грудные мышцы, работа только в лопатках",
+          "equipment": [
+            "mat",
+            "long_band"
+          ],
+          "images": [
+            "data/images/62ba46b93a576925.jpg",
+            "data/images/39a6d4cae7cb5e5f.jpg"
+          ]
+        },
+        {
+          "id": "ex_vsuuw8fl",
+          "name": "Отжимая через передние зубчатые мышцы",
+          "description": "Не подключаем грудные мышцы, работа только в лопатках. Если с прямыми ногами тяжело, можно поставить колени на пол",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/9608d9fc14d7d3bd.jpg",
+            "data/images/d3e8b1cbe96961c1.jpg"
+          ]
+        },
+        {
+          "id": "ex_y8jjc286",
+          "name": "Статика передних зубчатых мышц",
+          "description": "Поочерёдно поднимаем руки — касаемся ладонью противоположного плеча.\nДержим центр. Если с прямыми ногами тяжело, можно поставить колени на пол",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/beb1cd526c0be376.jpg",
+            "data/images/66e0efaddd72dfe1.jpg",
+            "data/images/6f78b81d9be2c74a.jpg"
+          ]
+        },
+        {
+          "id": "ex_6e1s099c",
+          "name": "Вращение относительно плеча",
+          "description": "Держим центр",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/7a05c0fd9f4063bc.jpg",
+            "data/images/9481649263a82efc.jpg"
+          ]
+        },
+        {
+          "id": "ex_1qmn0c9q",
+          "name": "МФР большой грудной мышцы",
+          "description": "Вдавливаем мяч. И отводим руку назад по разными углами для растягивания мышцы",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/9c8024deffc35695.jpg",
+            "data/images/f65917d2da55954b.jpg",
+            "data/images/57b655bedcece02e.jpg",
+            "data/images/7280e4014ff52a1a.jpg",
+            "data/images/6972e9cd0ec51257.jpg",
+            "data/images/b8826965cc6d6dca.jpg"
+          ]
+        },
+        {
+          "id": "ex_ei0h9bdl",
+          "name": "МФР ромбовидной и средней трапециевидной",
+          "description": "Мяч размещаем меду лопаткой и позвоночником. Делаем отведение лопатки. Под шею можно положить рол",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/957498edbca57c9b.jpg",
+            "data/images/c24de3792badc1ae.jpg",
+            "data/images/bf52377fa627a0ae.jpg",
+            "data/images/c03a2d18d786c49a.jpg"
+          ]
+        },
+        {
+          "id": "ex_rigdhsbv",
+          "name": "МФР ромбовидной и средней трапециевидной",
+          "description": "Мяч размещаем меду лопаткой и позвоночником. Делаем сгибания в плечевом суставе в разных углах. Под шею можно положить рол",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/957498edbca57c9b.jpg",
+            "data/images/c24de3792badc1ae.jpg",
+            "data/images/3677702543bab56c.jpg",
+            "data/images/9f947825c31bef3c.jpg"
+          ]
+        },
+        {
+          "id": "ex_0rod548t",
+          "name": "МФР трапециевидной",
+          "description": "С одной стороны опускаем лопатку вниз, голову наклоняем в противоположную сторону",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/1c9d01761d0cfe1d.jpg",
+            "data/images/b6e6c8137c47009e.jpg",
+            "data/images/c5ed78ec1eb2d8ba.jpg",
+            "data/images/267af42f4c6597a1.jpg",
+            "data/images/17df60c6c08e7a27.jpg",
+            "data/images/2ba6a1378b1c289c.jpg"
+          ]
+        },
+        {
+          "id": "ex_fkv9x2nh",
+          "name": "МФР",
+          "description": "Оказываем рукой лёгкое давление на головку плечевой кости",
+          "equipment": [
+            "mat"
+          ],
+          "images": [
+            "data/images/ebd6c43dedb90b58.jpg",
+            "data/images/329c5d1f6106076c.jpg"
+          ]
+        },
+        {
+          "id": "ex_c968hfpb",
           "name": "Вращение в грудном отделе",
           "description": "Рол между передней ногой и стеной для стабильности поясницы\nПоясница и плечо стабильны, мобильность в грудном отделе.",
           "equipment": [
@@ -13216,7 +13836,7 @@
           ]
         },
         {
-          "id": "ex_abj0dfsv",
+          "id": "ex_hdsl0mhl",
           "name": "Вращение в грудном отделе",
           "description": "Рол между передней ногой и стеной для стабильности поясницы\nПоясница и плечо стабильны, мобильность в грудном отделе.",
           "equipment": [
@@ -13229,7 +13849,7 @@
           ]
         },
         {
-          "id": "ex_cf4ghi6z",
+          "id": "ex_zj0c6ay3",
           "name": "Вращение в грудном отделе",
           "description": "Рол между передней ногой и стеной для стабильности поясницы. Руку кладём за голову для изоляции плечевого сустава.\nПоясница и плечо стабильны, мобильность в грудном отделе.",
           "equipment": [
@@ -13243,7 +13863,7 @@
           ]
         },
         {
-          "id": "ex_kvqnma65",
+          "id": "ex_txfer9nc",
           "name": "Вращение в грудном отделе",
           "description": "Рол между передней ногой и стеной для стабильности поясницы. Одна руку прикладывается к стене и стабильна. Другую руку отводим.\nПоясница и плечо стабильны, мобильность в грудном отделе.",
           "equipment": [
@@ -13257,7 +13877,7 @@
           ]
         },
         {
-          "id": "ex_zdk0dy1b",
+          "id": "ex_0fqjodli",
           "name": "Раскрытие в грудном отделе",
           "description": "Поясница и плечо стабильны, мобильность в грудном отделе.",
           "equipment": [
@@ -13272,140 +13892,521 @@
           ]
         },
         {
-          "id": "ex_ifm66kxu",
-          "name": "Приведение лопатки",
-          "description": "Голову кладём на руку, чтобы не напрягать шею. Прижимаем лопатку к позвоночнику одновременно рол прокатываем к себе",
+          "id": "ex_9zf0xgaj",
+          "name": "Вращение относительно плеча",
+          "description": "Меняем в статике наружную и внутреннюю ротацию",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/d2411d78bf3f8b40.jpg",
-            "data/images/903fba0f5b1bc1f0.jpg"
+            "data/images/4f1394ab241172a6.jpg",
+            "data/images/4f2b3fe99dc20ab7.jpg",
+            "data/images/369cbe8a33832a0f.jpg",
+            "data/images/4fe2af85b99f5a7f.jpg"
           ]
         },
         {
-          "id": "ex_mmvjtijj",
-          "name": "Приведение лопатки",
-          "description": "Широчайшая мышца не включается. Локоть прямой, без сгибаний. Лопатка скользит по грудной клетке.",
+          "id": "ex_ptjtvt9k",
+          "name": "Подъёмы с поворотом",
+          "description": "Поднимаем руку, поворачивается и отпускаем руку. Потом в обратном направлении.",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/d658b2813876c9e7.jpg",
-            "data/images/246c61734699db4b.jpg"
+            "data/images/92684b2d999aaf08.jpg",
+            "data/images/8f202c034b312439.jpg",
+            "data/images/d1163784c7becf8e.jpg",
+            "data/images/edd87c1897751051.jpg"
           ]
         },
         {
-          "id": "ex_lcuulcps",
-          "name": "Приведение лопатки и ротация в плечевом суставе",
-          "description": "Голову кладём на руку, чтобы не напрягать шею. В начальном положении проворачиваем плечо, чтобы большой палец указывал вниз. Прижимаем лопатку к позвоночнику и параллельно разворачиваем плечо, чтобы большой палец смотрел вверх, одновременно рол прокатываем к себе. Широчайшая мышца не включается.",
+          "id": "ex_hr7ht15b",
+          "name": "Вращение",
+          "description": "Тянем резинку на себя, потом поворачиваем руку вверх и поднимаем руки\nНагрузка асинхронная — резинка нагружает только одну руку",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/5d752d32b6341c0f.jpg",
-            "data/images/d9c875e8cd5d7d86.jpg"
+            "data/images/c8e9ec21e710c10b.jpg",
+            "data/images/26e0102551f5c8d9.jpg",
+            "data/images/36348b28abf83abd.jpg",
+            "data/images/22c71c8dff8ccc61.jpg"
           ]
         },
         {
-          "id": "ex_9o4wxcj5",
-          "name": "Приведение лопатки и ротация в плечевом суставе",
-          "description": "Широчайшая мышца не включается. Локоть прямой, без сгибаний. В начальном положении проворачиваем плечо, чтобы большой палец указывал вниз.  Лопатка скользит по грудной клетке, параллельно разворачиваем плечо, чтобы большой палец смотрел вверх.",
+          "id": "ex_exmtuten",
+          "name": "Раскрытие и сворачивание",
+          "description": "Нагрузка асинхронная — резинка нагружает только одну руку",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/47ae806d34567fa8.jpg",
-            "data/images/38fbe5d7685fcdfe.jpg"
+            "data/images/2b752d58fb40717e.jpg",
+            "data/images/e5a36e538431bf7c.jpg",
+            "data/images/5ac12b2bc3013dae.jpg"
           ]
         },
         {
-          "id": "ex_3gf62gzn",
-          "name": "Приведение лопатки и ротация в плечевом суставе и разгибание грудного отдела",
-          "description": "Макушка тянется вперёд. Разгибание не в пояснице, а в грудном отделе. Широчайшая мышца не включается. Локоть прямой, без сгибаний. В начальном положении проворачиваем плечо, чтобы большой палец указывал вниз. Лопатка скользит по грудной клетке, параллельно разворачиваем плечо, чтобы большой палец смотрел вверх. Обе руки разворачиваются и сворачиваются синхронно",
+          "id": "ex_qp3y5x8d",
+          "name": "Подъёмы и опускания рук",
+          "description": "Нагрузка асинхронная — резинка нагружает только одну руку",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/1dc8373276612633.jpg",
-            "data/images/8fe6e608e71c72a6.jpg"
+            "data/images/46f75416b62b758e.jpg",
+            "data/images/5e432f3cef1d9b1e.jpg",
+            "data/images/296a050988a20a62.jpg"
           ]
         },
         {
-          "id": "ex_9fec18hd",
-          "name": "МФР спины",
-          "description": "Руки за головой или на груди. Не перенапрягаем ключицу. Поясницу не прокатываем. Выше поясницы делим спину на три участка и по очереди их прокатываем.",
+          "id": "ex_xlbiv52u",
+          "name": "Разгибания",
+          "description": "Лента на противоположной ноге к руке",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/7bddfa5a7ca05d74.jpg",
-            "data/images/0db77bdc347c3fed.jpg"
+            "data/images/13d87f30e26a702c.jpg",
+            "data/images/3caa1e21a5e18029.jpg",
+            "data/images/b070aed919813956.jpg"
           ]
         },
         {
-          "id": "ex_vxk7ozh5",
-          "name": "МФР спины",
-          "description": "Руки за головой. Рол на месте. Раскрываем грудной отдел. Выше поясницы делим спину на три участка и по очереди их прокатываем.",
+          "id": "ex_uq6qkm3i",
+          "name": "Сгибания",
+          "description": "Лента на ноге с той же стороны, что и рука",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/7ac6d087ce49ecc4.jpg",
-            "data/images/b243a4d3c00751a3.jpg"
+            "data/images/572c97b35d2f3e85.jpg",
+            "data/images/813bb703f6da4d3e.jpg",
+            "data/images/3582c1b40a291c19.jpg"
           ]
         },
         {
-          "id": "ex_22mf9pay",
-          "name": "Боковые наклоны",
-          "description": "Макушку головы вытягиваем вперёд. Не компенсируем наклон сгибанием шеи — шея прямая, нейтральное положение головы. Выше поясницы делим спину на два/три участка и по очереди их прокатываем.",
+          "id": "ex_s8oen0js",
+          "name": "Разгибания",
+          "description": "",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/88e80adcb216e5b2.jpg",
-            "data/images/752254bb230161fd.jpg"
+            "data/images/8f20960eea0117c2.jpg",
+            "data/images/71dc9c929c89a064.jpg",
+            "data/images/33d0419fa7e3bb6e.jpg"
           ]
         },
         {
-          "id": "ex_kts63syk",
-          "name": "Ротация",
-          "description": "Нейтральное положение головы, живот собран. Поясница прямая, ротация только в грудном отделе. Выше поясницы делим спину на два/три участка и по очереди их прокатываем.",
+          "id": "ex_7vl6fd18",
+          "name": "Сгибания",
+          "description": "",
           "equipment": [
             "mat",
-            "roller"
+            "long_band"
           ],
           "images": [
-            "data/images/92e6fb896f4f30a8.jpg",
-            "data/images/2a96b6bf61a80da9.jpg"
+            "data/images/6258c3683721ce18.jpg",
+            "data/images/3fd3ec6fe6534b40.jpg",
+            "data/images/df496a6524397227.jpg"
           ]
         },
         {
-          "id": "ex_ho6hrkog",
-          "name": "Наклоны",
-          "description": "В нижнем положении стараемся полностью выпрямлять спину. Движение плавное",
+          "id": "ex_xf6h62s8",
+          "name": "Вращение относительно плеча",
+          "description": "Поднимаем руку с гирей вверх и вращаемся вокруг неё сначала один полный оборот в одну сторону, потом в другую.",
           "equipment": [
             "mat",
-            "roller"
+            "long_band",
+            "weight"
           ],
           "images": [
-            "data/images/19a1622b074868c5.jpg",
-            "data/images/8639d7eec80d15cd.jpg"
+            "data/images/3102470ec0b4c04b.jpg",
+            "data/images/f5fc4b94374f0556.jpg",
+            "data/images/9eb80a1ba88b255e.jpg",
+            "data/images/cdfa8a2ae222f342.jpg",
+            "data/images/33faca013f0d96f8.jpg"
           ]
         }
       ],
-      "complexes": [],
+      "complexes": [
+        {
+          "id": "cx_porj4zvl",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_adt5n2rx",
+              "exerciseId": "ex_tsku814g"
+            },
+            {
+              "id": "ci_7rudc77f",
+              "exerciseId": "ex_jrjcp6zd"
+            },
+            {
+              "id": "ci_4v867th4",
+              "exerciseId": "ex_sjac0fon"
+            },
+            {
+              "id": "ci_mp1ueq4o",
+              "exerciseId": "ex_cngzbmjo"
+            },
+            {
+              "id": "ci_fj98kx5y",
+              "exerciseId": "ex_jm5s3s1j"
+            }
+          ]
+        },
+        {
+          "id": "cx_t301lq52",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_yki4lqac",
+              "exerciseId": "ex_vk4afjpa"
+            },
+            {
+              "id": "ci_60j5y128",
+              "exerciseId": "ex_i65xzyq3"
+            },
+            {
+              "id": "ci_7jxo67gi",
+              "exerciseId": "ex_h1yanwae"
+            },
+            {
+              "id": "ci_awtv84em",
+              "exerciseId": "ex_58c6179u"
+            },
+            {
+              "id": "ci_q9ws33r9",
+              "exerciseId": "ex_uzlzks76"
+            }
+          ]
+        },
+        {
+          "id": "cx_2njoudar",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_wxhg4k9e",
+              "exerciseId": "ex_y9wt4hal"
+            },
+            {
+              "id": "ci_t6pqfmyo",
+              "exerciseId": "ex_daewcavq"
+            },
+            {
+              "id": "ci_5s8kv8v9",
+              "exerciseId": "ex_3c8p6twh"
+            },
+            {
+              "id": "ci_g3ljqcqe",
+              "exerciseId": "ex_7m0wx8q9"
+            },
+            {
+              "id": "ci_d40doxqn",
+              "exerciseId": "ex_3kj2jt9x"
+            }
+          ]
+        },
+        {
+          "id": "cx_n0150oqn",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_0lw7m68e",
+              "exerciseId": "ex_uhzxc7zj"
+            },
+            {
+              "id": "ci_453iio74",
+              "exerciseId": "ex_bcxr0m5n"
+            },
+            {
+              "id": "ci_73jh63my",
+              "exerciseId": "ex_8hrgrw9y"
+            },
+            {
+              "id": "ci_8sa5afbb",
+              "exerciseId": "ex_mke2k61q"
+            },
+            {
+              "id": "ci_7xcjn7uf",
+              "exerciseId": "ex_b58wnnn7"
+            }
+          ]
+        },
+        {
+          "id": "cx_4z34gyy6",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_lhdjr2k9",
+              "exerciseId": "ex_71b5ggdb"
+            },
+            {
+              "id": "ci_78e57pj1",
+              "exerciseId": "ex_b0lp5s9j"
+            },
+            {
+              "id": "ci_true3jbo",
+              "exerciseId": "ex_3s88e0nh"
+            },
+            {
+              "id": "ci_jn4jcac6",
+              "exerciseId": "ex_1lpn1at7"
+            },
+            {
+              "id": "ci_8opskipn",
+              "exerciseId": "ex_d8rnstgx"
+            }
+          ]
+        },
+        {
+          "id": "cx_ef4f9q59",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_feq011c9",
+              "exerciseId": "ex_3m3oy5bh"
+            },
+            {
+              "id": "ci_y8z2zg06",
+              "exerciseId": "ex_923lkrxv"
+            },
+            {
+              "id": "ci_qrbxtkbp",
+              "exerciseId": "ex_92os4ew5"
+            },
+            {
+              "id": "ci_91pr7t29",
+              "exerciseId": "ex_iohv6c9u"
+            },
+            {
+              "id": "ci_l17bcapz",
+              "exerciseId": "ex_drja5bn7"
+            }
+          ]
+        },
+        {
+          "id": "cx_8yxr90xc",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_sxgilb5m",
+              "exerciseId": "ex_2y9nc25w"
+            },
+            {
+              "id": "ci_4qxz810m",
+              "exerciseId": "ex_pzjstk72"
+            },
+            {
+              "id": "ci_10z09cft",
+              "exerciseId": "ex_wksnnuil"
+            },
+            {
+              "id": "ci_lhs0a8es",
+              "exerciseId": "ex_f550fxcg"
+            },
+            {
+              "id": "ci_tbq4nyd0",
+              "exerciseId": "ex_6x1au3ng"
+            }
+          ]
+        },
+        {
+          "id": "cx_oqo81q91",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_ef53qapy",
+              "exerciseId": "ex_7vdyorxr"
+            },
+            {
+              "id": "ci_zesx9ahu",
+              "exerciseId": "ex_xupj1tkk"
+            },
+            {
+              "id": "ci_03t26lqh",
+              "exerciseId": "ex_plmpcmd8"
+            },
+            {
+              "id": "ci_hv3n8184",
+              "exerciseId": "ex_ej0sg348"
+            },
+            {
+              "id": "ci_wf45gu4j",
+              "exerciseId": "ex_fsdhdqjd"
+            }
+          ]
+        },
+        {
+          "id": "cx_blyv6ics",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_siim57w7",
+              "exerciseId": "ex_8nojt2qh"
+            },
+            {
+              "id": "ci_ay4o9ow4",
+              "exerciseId": "ex_divs2h55"
+            },
+            {
+              "id": "ci_qpl4412h",
+              "exerciseId": "ex_tecmedq3"
+            },
+            {
+              "id": "ci_0sjapeax",
+              "exerciseId": "ex_kc4wyzb1"
+            },
+            {
+              "id": "ci_l7pj4dek",
+              "exerciseId": "ex_io2dgu4s"
+            }
+          ]
+        },
+        {
+          "id": "cx_hn1bt89z",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_muicii8p",
+              "exerciseId": "ex_ydk6e4oz"
+            },
+            {
+              "id": "ci_yycv4wy4",
+              "exerciseId": "ex_8xf6tikk"
+            },
+            {
+              "id": "ci_pl2bqedh",
+              "exerciseId": "ex_vsuuw8fl"
+            },
+            {
+              "id": "ci_6cisebx6",
+              "exerciseId": "ex_y8jjc286"
+            },
+            {
+              "id": "ci_amiximfd",
+              "exerciseId": "ex_6e1s099c"
+            }
+          ]
+        },
+        {
+          "id": "cx_20mh5hgf",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_50xw39ll",
+              "exerciseId": "ex_1qmn0c9q"
+            },
+            {
+              "id": "ci_94gywpv9",
+              "exerciseId": "ex_ei0h9bdl"
+            },
+            {
+              "id": "ci_4iedp20b",
+              "exerciseId": "ex_rigdhsbv"
+            },
+            {
+              "id": "ci_c7muw52k",
+              "exerciseId": "ex_0rod548t"
+            },
+            {
+              "id": "ci_x4lmx9pe",
+              "exerciseId": "ex_fkv9x2nh"
+            }
+          ]
+        },
+        {
+          "id": "cx_we3xe8dt",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_v4hyrrv9",
+              "exerciseId": "ex_c968hfpb"
+            },
+            {
+              "id": "ci_34xrj3i6",
+              "exerciseId": "ex_hdsl0mhl"
+            },
+            {
+              "id": "ci_mygvwmjj",
+              "exerciseId": "ex_zj0c6ay3"
+            },
+            {
+              "id": "ci_3cfidmww",
+              "exerciseId": "ex_txfer9nc"
+            },
+            {
+              "id": "ci_6tvrr93s",
+              "exerciseId": "ex_0fqjodli"
+            }
+          ]
+        },
+        {
+          "id": "cx_b5im32kx",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_ti5d106p",
+              "exerciseId": "ex_9zf0xgaj"
+            },
+            {
+              "id": "ci_4haaar2o",
+              "exerciseId": "ex_ptjtvt9k"
+            },
+            {
+              "id": "ci_nfty83xn",
+              "exerciseId": "ex_hr7ht15b"
+            },
+            {
+              "id": "ci_t7hgssan",
+              "exerciseId": "ex_exmtuten"
+            },
+            {
+              "id": "ci_vjyqmobz",
+              "exerciseId": "ex_qp3y5x8d"
+            }
+          ]
+        },
+        {
+          "id": "cx_h0qraxz1",
+          "enabled": true,
+          "items": [
+            {
+              "id": "ci_jig1d357",
+              "exerciseId": "ex_xlbiv52u"
+            },
+            {
+              "id": "ci_8dw2acf9",
+              "exerciseId": "ex_uq6qkm3i"
+            },
+            {
+              "id": "ci_l3l4ijvp",
+              "exerciseId": "ex_s8oen0js"
+            },
+            {
+              "id": "ci_o02clsy1",
+              "exerciseId": "ex_7vl6fd18"
+            },
+            {
+              "id": "ci_hmfs3grk",
+              "exerciseId": "ex_xf6h62s8"
+            }
+          ]
+        }
+      ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-05",
-      "scheduleMode": "interval",
+      "scheduleMode": "week",
       "weekDays": [
         1,
         2,
