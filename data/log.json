@@ -36675,6 +36675,100 @@
       "itemId": "ci_hfrnobu4",
       "date": "2026-12-14",
       "done": true
+    },
+    {
+      "id": "op_y15fcfpi",
+      "ts": 1797255624064,
+      "kind": "duration",
+      "exerciseId": "ex_3upjuvmv",
+      "sec": 878
+    },
+    {
+      "id": "op_q5p543vv",
+      "ts": 1797255624068,
+      "kind": "rate",
+      "exerciseId": "ex_3upjuvmv",
+      "axis": "technique",
+      "date": "2026-12-14",
+      "level": "easy"
+    },
+    {
+      "id": "op_bj5t0ild",
+      "ts": 1797255624071,
+      "kind": "rate",
+      "exerciseId": "ex_3upjuvmv",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-14",
+      "level": "easy"
+    },
+    {
+      "id": "op_oqdn3srl",
+      "ts": 1797255624072,
+      "kind": "rate",
+      "exerciseId": "ex_3upjuvmv",
+      "axis": "strength",
+      "date": "2026-12-14",
+      "level": "easy"
+    },
+    {
+      "id": "op_oppn5p1b",
+      "ts": 1797255624073,
+      "kind": "done",
+      "complexId": "cx_bsdp9evk",
+      "itemId": "ci_djrq8ri4",
+      "date": "2026-12-14",
+      "done": true
+    },
+    {
+      "id": "op_1y1pdikw",
+      "ts": 1797255624074,
+      "kind": "complex",
+      "complexId": "cx_bsdp9evk",
+      "date": "2026-12-14",
+      "done": true
+    },
+    {
+      "id": "op_bduom5zc",
+      "ts": 1797256475482,
+      "kind": "duration",
+      "exerciseId": "ex_n3rt0m8c",
+      "sec": 340
+    },
+    {
+      "id": "op_h31ib7yj",
+      "ts": 1797256475485,
+      "kind": "rate",
+      "exerciseId": "ex_n3rt0m8c",
+      "axis": "technique",
+      "date": "2026-12-14",
+      "level": "easy"
+    },
+    {
+      "id": "op_su2q17j7",
+      "ts": 1797256475487,
+      "kind": "rate",
+      "exerciseId": "ex_n3rt0m8c",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-14",
+      "level": "easy"
+    },
+    {
+      "id": "op_w4dbl0h5",
+      "ts": 1797256475489,
+      "kind": "rate",
+      "exerciseId": "ex_n3rt0m8c",
+      "axis": "strength",
+      "date": "2026-12-14",
+      "level": "easy"
+    },
+    {
+      "id": "op_ubkjwfip",
+      "ts": 1797256475491,
+      "kind": "done",
+      "complexId": "cx_3o4pomxj",
+      "itemId": "ci_r6nxh9do",
+      "date": "2026-12-14",
+      "done": true
     }
   ]
 }
