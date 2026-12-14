@@ -19641,7 +19641,7 @@
           ]
         }
       ],
-      "scheduleEnabled": true,
+      "scheduleEnabled": false,
       "scheduleStartDate": "2026-12-03",
       "intervalDays": 1,
       "includeWeekends": true
