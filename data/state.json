@@ -1271,13 +1271,9 @@
       ],
       "scheduleEnabled": false,
       "scheduleStartDate": "2026-11-18",
-      "scheduleMode": "week",
+      "scheduleMode": "interval",
       "weekDays": [
-        1,
-        2,
-        3,
-        4,
-        5
+        1
       ],
       "intervalDays": 2,
       "includeWeekends": false
@@ -16169,7 +16165,7 @@
       ],
       "scheduleEnabled": true,
       "scheduleStartDate": "2026-12-04",
-      "scheduleMode": "interval",
+      "scheduleMode": "week",
       "weekDays": [
         1,
         2,
