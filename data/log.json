@@ -38529,6 +38529,100 @@
       "itemId": "ci_10z09cft",
       "date": "2026-12-25",
       "done": true
+    },
+    {
+      "id": "op_05trjs7t",
+      "ts": 1798206002366,
+      "kind": "duration",
+      "exerciseId": "ex_f550fxcg",
+      "sec": 5
+    },
+    {
+      "id": "op_63g0vt7k",
+      "ts": 1798206002368,
+      "kind": "rate",
+      "exerciseId": "ex_f550fxcg",
+      "axis": "technique",
+      "date": "2026-12-25",
+      "level": "easy"
+    },
+    {
+      "id": "op_n2rq6llh",
+      "ts": 1798206002370,
+      "kind": "rate",
+      "exerciseId": "ex_f550fxcg",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-25",
+      "level": "easy"
+    },
+    {
+      "id": "op_wg5uko2t",
+      "ts": 1798206002372,
+      "kind": "rate",
+      "exerciseId": "ex_f550fxcg",
+      "axis": "strength",
+      "date": "2026-12-25",
+      "level": "easy"
+    },
+    {
+      "id": "op_7ibr4a4a",
+      "ts": 1798206002374,
+      "kind": "done",
+      "complexId": "cx_8yxr90xc",
+      "itemId": "ci_lhs0a8es",
+      "date": "2026-12-25",
+      "done": true
+    },
+    {
+      "id": "op_qfu6bbv6",
+      "ts": 1798207352591,
+      "kind": "duration",
+      "exerciseId": "ex_6x1au3ng",
+      "sec": 1350
+    },
+    {
+      "id": "op_noi2qfra",
+      "ts": 1798207352595,
+      "kind": "rate",
+      "exerciseId": "ex_6x1au3ng",
+      "axis": "technique",
+      "date": "2026-12-25",
+      "level": "easy"
+    },
+    {
+      "id": "op_tdakjvc1",
+      "ts": 1798207352597,
+      "kind": "rate",
+      "exerciseId": "ex_6x1au3ng",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-25",
+      "level": "easy"
+    },
+    {
+      "id": "op_48sbgamg",
+      "ts": 1798207352599,
+      "kind": "rate",
+      "exerciseId": "ex_6x1au3ng",
+      "axis": "strength",
+      "date": "2026-12-25",
+      "level": "easy"
+    },
+    {
+      "id": "op_om4szzjr",
+      "ts": 1798207352602,
+      "kind": "done",
+      "complexId": "cx_8yxr90xc",
+      "itemId": "ci_tbq4nyd0",
+      "date": "2026-12-25",
+      "done": true
+    },
+    {
+      "id": "op_z3i15ujv",
+      "ts": 1798207352604,
+      "kind": "complex",
+      "complexId": "cx_8yxr90xc",
+      "date": "2026-12-25",
+      "done": true
     }
   ]
 }
