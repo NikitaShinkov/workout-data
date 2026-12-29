@@ -36951,13 +36951,6 @@
       "done": true
     },
     {
-      "id": "op_b7p4n4b1",
-      "ts": 1797336591796,
-      "kind": "duration",
-      "exerciseId": "ex_mpdedmmk",
-      "sec": 120
-    },
-    {
       "id": "op_zzu76g28",
       "ts": 1797336591799,
       "kind": "rate",
@@ -39736,6 +39729,49 @@
       "ts": 1798550551077,
       "kind": "complex",
       "complexId": "cx_wtvtlm9u",
+      "date": "2026-12-29",
+      "done": true
+    },
+    {
+      "id": "op_tua8h4hr",
+      "ts": 1798551623018,
+      "kind": "duration",
+      "exerciseId": "ex_mpdedmmk",
+      "sec": 157
+    },
+    {
+      "id": "op_mtsp7mk3",
+      "ts": 1798551623021,
+      "kind": "rate",
+      "exerciseId": "ex_mpdedmmk",
+      "axis": "technique",
+      "date": "2026-12-29",
+      "level": "easy"
+    },
+    {
+      "id": "op_hwl05cdf",
+      "ts": 1798551623023,
+      "kind": "rate",
+      "exerciseId": "ex_mpdedmmk",
+      "axis": "rangeOfMotion",
+      "date": "2026-12-29",
+      "level": "easy"
+    },
+    {
+      "id": "op_0ulyp1ri",
+      "ts": 1798551623025,
+      "kind": "rate",
+      "exerciseId": "ex_mpdedmmk",
+      "axis": "strength",
+      "date": "2026-12-29",
+      "level": "easy"
+    },
+    {
+      "id": "op_r8ip7lu8",
+      "ts": 1798551623027,
+      "kind": "done",
+      "complexId": "cx_6m19tg62",
+      "itemId": "ci_tljtmhw6",
       "date": "2026-12-29",
       "done": true
     }
